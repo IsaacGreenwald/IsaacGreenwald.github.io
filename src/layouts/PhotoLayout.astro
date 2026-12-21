@@ -29,7 +29,10 @@ const {
 
     <header class:list={['topbar', { transparent: transparentHeader }]}>
       <a class="wordmark" href="/">Isaac Greenwald</a>
-      <nav class="nav">
+      <button class="menu-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-nav">
+        <span></span><span></span>
+      </button>
+      <nav class="nav" id="site-nav">
         {links.map((link: { href: string; label: string; key?: string }) => (
           <a href={link.href} class:list={{ active: active === link.key }}>{link.label}</a>
         ))}
@@ -37,6 +40,18 @@ const {
     </header>
 
     <slot />
+
+    <script>
+      const header = document.querySelector('.topbar');
+      const toggle = header?.querySelector('.menu-toggle');
+      const setOpen = (open: boolean) => {
+        header?.classList.toggle('menu-open', open);
+        toggle?.setAttribute('aria-expanded', String(open));
+      };
+      toggle?.addEventListener('click', () => setOpen(!header?.classList.contains('menu-open')));
+      header?.querySelectorAll('.nav a').forEach(a => a.addEventListener('click', () => setOpen(false)));
+      document.addEventListener('keydown', e => { if (e.key === 'Escape') setOpen(false); });
+    </script>
 
     <style is:global>
       :root {
@@ -164,6 +179,74 @@ const {
       }
       .nav a:hover { opacity: 1; }
       .nav a.active { opacity: 1; color: var(--accent); }
+
+      .menu-toggle { display: none; }
+
+      /* ---------- MOBILE HEADER ---------- */
+      @media (max-width: 880px) {
+        :root { --header-h: 3.75rem; }
+        .topbar,
+        .topbar.transparent {
+          height: var(--header-h);
+          padding: 0 1.25rem;
+          background: rgba(10, 10, 10, 0.82);
+          backdrop-filter: blur(12px);
+          -webkit-backdrop-filter: blur(12px);
+        }
+        .wordmark { font-size: 0.8rem; opacity: 0.85; }
+
+        .menu-toggle {
+          display: flex;
+          flex-direction: column;
+          justify-content: center;
+          gap: 6px;
+          width: 44px;
+          height: 44px;
+          margin-right: -10px;
+          padding: 0 10px;
+          background: none;
+          border: none;
+          cursor: pointer;
+        }
+        .menu-toggle span {
+          display: block;
+          height: 1.5px;
+          width: 100%;
+          background: var(--text);
+          transition: transform 0.25s ease;
+        }
+        .menu-open .menu-toggle span:first-child { transform: translateY(3.75px) rotate(45deg); }
+        .menu-open .menu-toggle span:last-child { transform: translateY(-3.75px) rotate(-45deg); }
+
+        .nav {
+          position: absolute;
+          top: 100%;
+          left: 0;
+          right: 0;
+          flex-direction: column;
+          gap: 0;
+          padding: 0.5rem 1.25rem 1.25rem;
+          background: var(--bg);
+          border-bottom: 1px solid var(--hairline);
+          font-size: 0.85rem;
+          visibility: hidden;
+          opacity: 0;
+          transform: translateY(-6px);
+          transition: opacity 0.2s ease, transform 0.2s ease, visibility 0s linear 0.2s;
+        }
+        .menu-open .nav {
+          visibility: visible;
+          opacity: 1;
+          transform: none;
+          transition: opacity 0.2s ease, transform 0.2s ease;
+        }
+        .nav a {
+          opacity: 0.75;
+          padding: 0.9rem 0;
+          border-bottom: 1px solid var(--hairline);
+        }
+        .nav a:last-child { border-bottom: none; }
+      }
     </style>
   </body>
 </html>

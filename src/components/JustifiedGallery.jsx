@@ -99,6 +99,21 @@ function useContainerWidth() {
   return [ref, width];
 }
 
+// Horizontal swipe on touch screens steps through the lightbox.
+function swipeHandlers(onNav) {
+  let x0 = null, y0 = null;
+  return {
+    onTouchStart: e => { x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; },
+    onTouchEnd: e => {
+      if (x0 === null) return;
+      const dx = e.changedTouches[0].clientX - x0;
+      const dy = e.changedTouches[0].clientY - y0;
+      x0 = y0 = null;
+      if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy)) onNav(dx < 0 ? 1 : -1);
+    }
+  };
+}
+
 function Lightbox({ photos, index, onClose, onNav }) {
   useEffect(() => {
     const onKey = e => {
@@ -120,7 +135,7 @@ function Lightbox({ photos, index, onClose, onNav }) {
   const date = exifDate(photo.exif);
 
   return (
-    <div className="lb-overlay" onClick={onClose}>
+    <div className="lb-overlay" onClick={onClose} {...swipeHandlers(onNav)}>
       <button className="lb-close" aria-label="Close" onClick={onClose}>×</button>
       <button
         className="lb-arrow lb-prev"
@@ -155,18 +170,25 @@ export default function JustifiedGallery({
   const [ref, width] = useContainerWidth();
   const [open, setOpen] = useState(null);
 
+  // On narrow screens, scale rows down so a landscape frame isn't cropped to a
+  // sliver and gaps don't eat the layout.
+  const narrow = width > 0 && width < 700;
+  const rowHeight = narrow ? Math.min(targetRowHeight, Math.max(160, width * 0.62)) : targetRowHeight;
+  const colGap = narrow ? Math.min(gap, 8) : gap;
+  const rowSpacing = narrow ? Math.min(rowGap, 12) : rowGap;
+
   const rows = useMemo(
-    () => computeRows(photos, width, targetRowHeight, gap, uniform),
-    [photos, width, targetRowHeight, gap, uniform]
+    () => computeRows(photos, width, rowHeight, colGap, uniform),
+    [photos, width, rowHeight, colGap, uniform]
   );
 
   const nav = dir =>
     setOpen(i => (i + dir + photos.length) % photos.length);
 
   return (
-    <div className="jgallery" ref={ref} style={{ display: 'flex', flexDirection: 'column', rowGap: `${rowGap}px` }}>
+    <div className="jgallery" ref={ref} style={{ display: 'flex', flexDirection: 'column', rowGap: `${rowSpacing}px` }}>
       {rows.map((row, ri) => (
-        <div className="jrow" key={ri} style={{ gap: `${gap}px`, height: `${row.height}px` }}>
+        <div className="jrow" key={ri} style={{ gap: `${colGap}px`, height: `${row.height}px` }}>
           {row.items.map(({ photo, width: w }) => (
             <figure
               className="jphoto"
@@ -291,6 +313,18 @@ export default function JustifiedGallery({
         .lb-arrow:hover { opacity: 1; }
         .lb-prev { left: 0.5rem; }
         .lb-next { right: 0.5rem; }
+
+        @media (max-width: 640px) {
+          .lb-img { max-width: 100vw; }
+          .lb-arrow {
+            top: auto;
+            bottom: 1rem;
+            transform: none;
+            font-size: 2.5rem;
+            padding: 0.5rem 1.25rem;
+          }
+          .lb-close { top: 0.5rem; right: 0.75rem; padding: 0.25rem 0.5rem; }
+        }
       `}</style>
     </div>
   );

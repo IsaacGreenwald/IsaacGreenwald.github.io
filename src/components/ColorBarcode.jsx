@@ -144,6 +144,21 @@ const sortFunctions = {
   date: (a, b) => (a.exif?.date || '').localeCompare(b.exif?.date || '')
 };
 
+// Horizontal swipe on touch screens steps through the lightbox.
+function swipeHandlers(onNav) {
+  let x0 = null, y0 = null;
+  return {
+    onTouchStart: e => { x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; },
+    onTouchEnd: e => {
+      if (x0 === null) return;
+      const dx = e.changedTouches[0].clientX - x0;
+      const dy = e.changedTouches[0].clientY - y0;
+      x0 = y0 = null;
+      if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy)) onNav(dx < 0 ? 1 : -1);
+    }
+  };
+}
+
 function Lightbox({ items, index, onClose, onNav }) {
   useEffect(() => {
     const onKey = e => {
@@ -163,7 +178,7 @@ function Lightbox({ items, index, onClose, onNav }) {
   const big = photo.sizes[photo.sizes.length - 1];
 
   return (
-    <div className="lb-overlay" onClick={onClose}>
+    <div className="lb-overlay" onClick={onClose} {...swipeHandlers(onNav)}>
       <button className="lb-close" aria-label="Close" onClick={onClose}>×</button>
       <button className="lb-arrow lb-prev" aria-label="Previous" onClick={e => { e.stopPropagation(); onNav(-1); }}>‹</button>
       <img className="lb-img" src={`${photo.src}-${big}.webp`} alt="" onClick={e => e.stopPropagation()} />
@@ -371,7 +386,8 @@ export default function ColorBarcode({ photos }) {
 
         .stripe {
           position: relative;
-          flex: 0 0 3px;
+          flex: 0 1 3px;
+          min-width: 1px;
           height: 100%;
           filter: saturate(1.2);
           cursor: pointer;
@@ -534,6 +550,33 @@ export default function ColorBarcode({ photos }) {
 
         .lb-prev { left: 0.5rem; }
         .lb-next { right: 0.5rem; }
+
+        @media (max-width: 640px) {
+          .color-barcode { padding: 1rem 0; }
+          .sort-controls { gap: 1.5rem; margin-bottom: 1.25rem; }
+          .sort-controls button { padding: 0.6rem 0; font-size: 0.72rem; }
+          .barcode-wrapper { height: 140px; }
+          .matches { margin-top: 2.5rem; padding-top: 1.75rem; opacity: 1; }
+          .matches-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 0.5rem;
+          }
+          .match { height: auto; aspect-ratio: 1; }
+          .match img { width: 100%; height: 100%; object-fit: cover; }
+        }
+
+        @media (max-width: 640px) {
+          .lb-img { max-width: 100vw; }
+          .lb-arrow {
+            top: auto;
+            bottom: 1rem;
+            transform: none;
+            font-size: 2.5rem;
+            padding: 0.5rem 1.25rem;
+          }
+          .lb-close { top: 0.5rem; right: 0.75rem; padding: 0.25rem 0.5rem; }
+        }
       `}</style>
     </div>
   );

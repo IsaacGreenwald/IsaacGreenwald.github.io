@@ -15,8 +15,11 @@ const intro =
   'have to work and the interfaces that make them feel like yours. Off the clock: bouldering at a ' +
   'V12 level, plus film and digital photography.';
 
+const location = 'New Orleans, LA · Relocating to Denver, CO';
+
 const about = [
-  'I build AI tooling, web apps, and developer infrastructure — usually because I hit some everyday friction and want to ship the fix.',
+  'I build AI tooling, web apps, and developer infrastructure — lately that means agentic workflows and MCP integrations that let AI clients like Claude and Cursor work with real enterprise data.',
+  'I tend to take features end-to-end: Python and FastAPI on the back end, Angular or React on the front, and the access controls and infrastructure that hold it together.',
   'My thesis dug into how students actually use AI, and it left me caring as much about how these tools get used as how they get built.'
 ];
 
@@ -24,11 +27,17 @@ const education = {
   school: 'Colorado College',
   degree: 'B.A. Computer Science, Minor in Statistics',
   thesis: 'Analysis of Artificial Intelligence Use at Colorado College',
+  honors: ['GPA 3.89', "Dean's List"],
   period: 'May 2025'
 };
 
 const skills = [
-  'Python', 'Angular', 'React', 'Node.js', 'PostgreSQL', 'FastAPI', 'Docker', 'Git'
+  { group: 'Languages', items: ['Python', 'TypeScript', 'JavaScript', 'SQL', 'Java', 'R', 'C', 'Apex'] },
+  { group: 'AI / ML', items: ['Agentic AI workflows', 'MCP', 'LLM integration', 'NLP', 'Prompt engineering'] },
+  {
+    group: 'Frameworks & Tools',
+    items: ['FastAPI', 'React', 'Node.js', 'Angular', 'PostgreSQL', 'Docker', 'Google Cloud Storage', 'Git', 'CI/CD', 'REST APIs', 'Salesforce', 'Firebase']
+  }
 ];
 
 const projects = [
@@ -53,10 +62,12 @@ const experience = [
     role: 'AI Software Engineer',
     org: 'Copado',
     period: 'Apr 2026 - Present',
+    note: 'Converted from intern to full-time',
     points: [
-      "Own end-to-end design and development of a dataset-sharing feature for the company's AI platform, letting users securely share datasets with one another.",
-      'Debug and improve the reliability of agentic AI workflows that deploy an AI agent in a VM to run scheduled multi-step task sequences.',
-      'Ship changes across 5 large-scale repositories spanning agent frameworks and Angular UI.'
+      "Designed and shipped an end-to-end dataset-sharing feature with granular access controls for Copado's AI platform, built in Python and FastAPI with an Angular front end, used across 380+ enterprise accounts.",
+      'Independently designed and built a document preview feature in Python (FastAPI) and Angular supporting 10+ file types, including binary formats like PDF and Word, served from Google Cloud Storage via keyless, per-user access.',
+      "Collaborating with infrastructure engineers to expose the platform's MCP (Model Context Protocol) server to external AI clients such as Claude and Cursor, and building an admin dashboard to monitor active client connections and manage access grants, including revocation.",
+      'Improved the reliability of Python-based agentic AI workflows that execute scheduled, multi-step task sequences, diagnosing and resolving failure modes in the agent orchestration layer.'
     ]
   },
   {
@@ -64,9 +75,8 @@ const experience = [
     org: 'Copado',
     period: 'Jan 2026 - Mar 2026',
     points: [
-      'Implemented Git-based CI/CD pipelines and navigated Salesforce multi-tenant architecture alongside architect mentors.',
-      'Conducted root-cause analysis in mirrored reproduction environments to resolve complex deployment errors and customer blockers.',
-      'Built autonomous agents and automated testing pipelines to reduce manual development overhead.'
+      'Diagnosed and resolved complex deployment errors and customer blockers through root-cause analysis in mirrored reproduction environments.',
+      'Implemented Git-based CI/CD pipelines within a Salesforce multi-tenant architecture alongside architect mentors.'
     ]
   },
   {
@@ -74,8 +84,7 @@ const experience = [
     org: 'Farmhouse Chocolates',
     period: 'Dec 2025 - Jan 2026',
     points: [
-      'Built a full-stack web app (React, Node.js, Firebase) to automate inventory tracking and employee task management for a local business.',
-      'Assessed requirements and mapped workflows to find pain points in manual processes and design solutions.'
+      'Developed a full-stack web application (React, Node.js, Firebase) to automate inventory tracking and employee task management for local business operations.'
     ]
   },
   {
@@ -83,8 +92,7 @@ const experience = [
     org: 'NSF REU · Montana State University',
     period: 'May 2023 - Aug 2023',
     points: [
-      'Evaluated the effectiveness of Snort intrusion detection against network-based attacks.',
-      'Built a Docker-based client-server test environment to simulate attacks and measure detection accuracy.'
+      'Built a Docker-based client-server environment to simulate network attacks and measure the detection accuracy of Snort intrusion-detection software.'
     ]
   }
 ];
@@ -108,6 +116,7 @@ const openNew = (href: string) => ext(href) || (href && href.endsWith('.pdf'));
         <p class="eyebrow">{eyebrow}</p>
         <h1 class="display">Isaac<br />Greenwald</h1>
         <p class="intro">{intro}</p>
+        <p class="location">{location}</p>
         <div class="links">
           {socials.map(s => (
             <a href={s.href} target={openNew(s.href) ? '_blank' : undefined} rel={openNew(s.href) ? 'noopener' : undefined}>{s.label}</a>
@@ -127,14 +136,22 @@ const openNew = (href: string) => ext(href) || (href && href.endsWith('.pdf'));
             <span class="edu-period">{education.period}</span>
           </div>
           <p class="edu-degree">{education.degree}</p>
+          <p class="edu-honors">{education.honors.join('  ·  ')}</p>
           <p class="edu-thesis"><span class="edu-thesis-label">Thesis</span> {education.thesis}</p>
         </div>
       </section>
 
       <section id="stack" class="block">
         <h2 class="kicker">Stack</h2>
-        <div class="tags">
-          {skills.map(s => <span class="tag">{s}</span>)}
+        <div class="skill-groups">
+          {skills.map(g => (
+            <div class="skill-group">
+              <h3 class="skill-label">{g.group}</h3>
+              <div class="tags">
+                {g.items.map(s => <span class="tag">{s}</span>)}
+              </div>
+            </div>
+          ))}
         </div>
       </section>
 
@@ -169,6 +186,7 @@ const openNew = (href: string) => ext(href) || (href && href.endsWith('.pdf'));
               <div class="exp-period">{e.period}</div>
               <div class="exp-body">
                 <h3>{e.role} <span class="exp-org">· {e.org}</span></h3>
+                {e.note && <p class="exp-note">{e.note}</p>}
                 <ul class="exp-points">
                   {e.points.map(pt => <li>{pt}</li>)}
                 </ul>
@@ -286,6 +304,15 @@ const openNew = (href: string) => ext(href) || (href && href.endsWith('.pdf'));
       color: #b4b4b4;
     }
 
+    .location {
+      margin-top: 1rem;
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: #8f8f8f;
+    }
+
     /* ---------- LINK ROWS ---------- */
     .links {
       display: flex;
@@ -375,6 +402,14 @@ const openNew = (href: string) => ext(href) || (href && href.endsWith('.pdf'));
     }
     .edu h3 { font-size: 1.3rem; font-weight: 500; letter-spacing: -0.01em; }
     .edu-degree { color: #a4a4a4; font-size: 0.95rem; margin-top: 0.3rem; }
+    .edu-honors {
+      margin-top: 0.35rem;
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #a6a6a6;
+    }
     .edu-thesis {
       margin-top: 0.85rem;
       color: #d4d4d4;
@@ -389,6 +424,18 @@ const openNew = (href: string) => ext(href) || (href && href.endsWith('.pdf'));
       color: var(--accent);
       margin-right: 0.5rem;
       vertical-align: 0.05em;
+    }
+
+    /* ---------- SKILLS ---------- */
+    .skill-groups { display: flex; flex-direction: column; gap: 1.6rem; }
+    .skill-label {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      font-weight: 400;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: #8f8f8f;
+      margin-bottom: 0.7rem;
     }
 
     /* ---------- TAGS ---------- */
@@ -471,6 +518,12 @@ const openNew = (href: string) => ext(href) || (href && href.endsWith('.pdf'));
     }
     .exp-body h3 { font-size: 1.08rem; font-weight: 500; }
     .exp-org { color: var(--muted); font-weight: 400; }
+    .exp-note {
+      margin-top: 0.3rem;
+      font-size: 0.82rem;
+      font-style: italic;
+      color: #8a8a8a;
+    }
     .exp-points {
       list-style: none;
       margin-top: 0.7rem;
@@ -504,27 +557,49 @@ const openNew = (href: string) => ext(href) || (href && href.endsWith('.pdf'));
         left: 0;
         transform: none;
         width: 100%;
-        height: 55vh;
+        height: 100%;
         aspect-ratio: auto;
         background:
-          linear-gradient(to bottom, rgba(10, 10, 10, 0.5) 0%, rgba(10, 10, 10, 0.85) 55%, rgba(10, 10, 10, 1) 80%) center top / 100% 100% no-repeat,
-          url('/hands.png') center top / cover no-repeat;
-        filter: brightness(0.52) contrast(1.04);
-        -webkit-mask-image: linear-gradient(to bottom, #000 0 30%, transparent 78%);
-        mask-image: linear-gradient(to bottom, #000 0 30%, transparent 78%);
+          linear-gradient(to bottom, rgba(10, 10, 10, 0.35) 0%, rgba(10, 10, 10, 0.7) 60%, rgba(10, 10, 10, 1) 100%) center top / 100% 100% no-repeat,
+          url('/hands.png') 30% top / cover no-repeat;
+        filter: brightness(0.55) contrast(1.04);
+        -webkit-mask-image: linear-gradient(to bottom, #000 0 45%, transparent 100%);
+        mask-image: linear-gradient(to bottom, #000 0 45%, transparent 100%);
       }
-      .hero { max-width: none; padding-left: 0; }
+      .hero { max-width: 36rem; padding: 0; }
+      .hero::before { inset: -4rem -1.5rem; }
       .hero-col {
-        position: static;
+        position: relative;
         height: auto;
-        min-height: 60vh;
-        padding: 3rem 0 2rem;
         margin: 0 -1.5rem;
-        padding-left: 1.5rem;
-        padding-right: 1.5rem;
+        padding: calc(var(--header-h) + 3.5rem) 1.5rem 3rem;
       }
-      .content-col { padding: 2rem 0 4rem; }
-      .exp { grid-template-columns: 1fr; gap: 0.5rem; }
+      .display { font-size: clamp(2.75rem, 12vw, 4rem); }
+      .intro { margin-top: 1.5rem; font-size: 1rem; }
+      .hero .links { margin-top: 2rem; gap: 0.6rem 1.4rem; font-size: 0.85rem; }
+      .links a { opacity: 0.85; }
+
+      .content-col { padding: 1rem 0 4rem; }
+      .block { padding: 3rem 0; }
+      .kicker { margin-bottom: 1.5rem; }
+      .prose { font-size: 0.98rem; }
+
+      .edu { padding: 1.2rem 1.25rem; }
+      .edu-head { flex-direction: column; gap: 0.2rem; }
+
+      .tag { font-size: 0.74rem; padding: 0.32rem 0.7rem; }
+
+      .project-link { padding: 1.25rem; }
+      .project-head h3 { font-size: 1.25rem; }
+
+      .exp { grid-template-columns: 1fr; gap: 0.35rem; padding: 1.4rem 0; }
+      .exp-period { padding-top: 0; }
+      .exp-points li { font-size: 0.92rem; }
+    }
+
+    /* Hover lifts feel sticky on touch screens. */
+    @media (hover: none) {
+      a.project-link:hover { transform: none; }
     }
   </style>
 </PhotoLayout>

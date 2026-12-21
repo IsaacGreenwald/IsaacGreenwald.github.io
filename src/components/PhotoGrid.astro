@@ -95,7 +95,11 @@ if (order === 'interleave') items = interleave(items);
   .photo-grid[data-layout='justified'] .photo {
     height: var(--row-h);
     width: calc(var(--ar) * var(--row-h));
+    max-width: 100%;
     flex: 0 0 auto;
+  }
+  @media (max-width: 640px) {
+    .photo-grid { --row-h: 200px; --gap: 6px; }
   }
 
   /* ---------- MASONRY ---------- */

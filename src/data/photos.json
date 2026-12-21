@@ -2,7 +2,7 @@
   {
     "id": "bw-europe-eurofilm1",
     "src": "/photos/bw-europe-eurofilm1",
-    "location": "bw\\europe",
+    "location": "bw/europe",
     "width": 2222,
     "height": 3333,
     "sizes": [
@@ -25,7 +25,7 @@
   {
     "id": "bw-europe-eurofilm2",
     "src": "/photos/bw-europe-eurofilm2",
-    "location": "bw\\europe",
+    "location": "bw/europe",
     "width": 2197,
     "height": 3296,
     "sizes": [
@@ -48,7 +48,7 @@
   {
     "id": "bw-europe-eurofilm3",
     "src": "/photos/bw-europe-eurofilm3",
-    "location": "bw\\europe",
+    "location": "bw/europe",
     "width": 3355,
     "height": 2237,
     "sizes": [
@@ -71,7 +71,7 @@
   {
     "id": "bw-europe-eurofilm4",
     "src": "/photos/bw-europe-eurofilm4",
-    "location": "bw\\europe",
+    "location": "bw/europe",
     "width": 2213,
     "height": 3319,
     "sizes": [
@@ -94,7 +94,7 @@
   {
     "id": "bw-europe-eurofilm5",
     "src": "/photos/bw-europe-eurofilm5",
-    "location": "bw\\europe",
+    "location": "bw/europe",
     "width": 2203,
     "height": 3305,
     "sizes": [
@@ -117,7 +117,7 @@
   {
     "id": "bw-europe-eurofilm6",
     "src": "/photos/bw-europe-eurofilm6",
-    "location": "bw\\europe",
+    "location": "bw/europe",
     "width": 2265,
     "height": 3371,
     "sizes": [
@@ -140,7 +140,7 @@
   {
     "id": "bw-nyc-bw1",
     "src": "/photos/bw-nyc-bw1",
-    "location": "bw\\nyc",
+    "location": "bw/nyc",
     "width": 2996,
     "height": 1997,
     "sizes": [
@@ -163,7 +163,7 @@
   {
     "id": "bw-nyc-bw10",
     "src": "/photos/bw-nyc-bw10",
-    "location": "bw\\nyc",
+    "location": "bw/nyc",
     "width": 2048,
     "height": 1365,
     "sizes": [
@@ -186,7 +186,7 @@
   {
     "id": "bw-nyc-bw11",
     "src": "/photos/bw-nyc-bw11",
-    "location": "bw\\nyc",
+    "location": "bw/nyc",
     "width": 1365,
     "height": 2048,
     "sizes": [
@@ -208,7 +208,7 @@
   {
     "id": "bw-nyc-bw12",
     "src": "/photos/bw-nyc-bw12",
-    "location": "bw\\nyc",
+    "location": "bw/nyc",
     "width": 2048,
     "height": 1365,
     "sizes": [
@@ -231,7 +231,7 @@
   {
     "id": "bw-nyc-bw2",
     "src": "/photos/bw-nyc-bw2",
-    "location": "bw\\nyc",
+    "location": "bw/nyc",
     "width": 2048,
     "height": 1365,
     "sizes": [
@@ -254,7 +254,7 @@
   {
     "id": "bw-nyc-bw3",
     "src": "/photos/bw-nyc-bw3",
-    "location": "bw\\nyc",
+    "location": "bw/nyc",
     "width": 1365,
     "height": 2048,
     "sizes": [
@@ -276,7 +276,7 @@
   {
     "id": "bw-nyc-bw4",
     "src": "/photos/bw-nyc-bw4",
-    "location": "bw\\nyc",
+    "location": "bw/nyc",
     "width": 1365,
     "height": 2048,
     "sizes": [
@@ -298,7 +298,7 @@
   {
     "id": "bw-nyc-bw5",
     "src": "/photos/bw-nyc-bw5",
-    "location": "bw\\nyc",
+    "location": "bw/nyc",
     "width": 2048,
     "height": 1367,
     "sizes": [
@@ -321,7 +321,7 @@
   {
     "id": "bw-nyc-bw6",
     "src": "/photos/bw-nyc-bw6",
-    "location": "bw\\nyc",
+    "location": "bw/nyc",
     "width": 2048,
     "height": 1365,
     "sizes": [
@@ -344,7 +344,7 @@
   {
     "id": "bw-nyc-bw7",
     "src": "/photos/bw-nyc-bw7",
-    "location": "bw\\nyc",
+    "location": "bw/nyc",
     "width": 2048,
     "height": 1365,
     "sizes": [
@@ -367,7 +367,7 @@
   {
     "id": "bw-nyc-bw8",
     "src": "/photos/bw-nyc-bw8",
-    "location": "bw\\nyc",
+    "location": "bw/nyc",
     "width": 2048,
     "height": 1365,
     "sizes": [
@@ -390,7 +390,7 @@
   {
     "id": "bw-nyc-bw9",
     "src": "/photos/bw-nyc-bw9",
-    "location": "bw\\nyc",
+    "location": "bw/nyc",
     "width": 2048,
     "height": 1365,
     "sizes": [
@@ -413,7 +413,7 @@
   {
     "id": "color-pnw-pnw1",
     "src": "/photos/color-pnw-pnw1",
-    "location": "color\\pnw",
+    "location": "color/pnw",
     "width": 1365,
     "height": 2048,
     "sizes": [
@@ -435,7 +435,7 @@
   {
     "id": "color-pnw-pnw10",
     "src": "/photos/color-pnw-pnw10",
-    "location": "color\\pnw",
+    "location": "color/pnw",
     "width": 1365,
     "height": 2048,
     "sizes": [
@@ -457,7 +457,7 @@
   {
     "id": "color-pnw-pnw11",
     "src": "/photos/color-pnw-pnw11",
-    "location": "color\\pnw",
+    "location": "color/pnw",
     "width": 1365,
     "height": 2048,
     "sizes": [
@@ -479,7 +479,7 @@
   {
     "id": "color-pnw-pnw2",
     "src": "/photos/color-pnw-pnw2",
-    "location": "color\\pnw",
+    "location": "color/pnw",
     "width": 1365,
     "height": 2048,
     "sizes": [
@@ -501,7 +501,7 @@
   {
     "id": "color-pnw-pnw3",
     "src": "/photos/color-pnw-pnw3",
-    "location": "color\\pnw",
+    "location": "color/pnw",
     "width": 2048,
     "height": 1365,
     "sizes": [
@@ -524,7 +524,7 @@
   {
     "id": "color-pnw-pnw4",
     "src": "/photos/color-pnw-pnw4",
-    "location": "color\\pnw",
+    "location": "color/pnw",
     "width": 1365,
     "height": 2048,
     "sizes": [
@@ -546,7 +546,7 @@
   {
     "id": "color-pnw-pnw5",
     "src": "/photos/color-pnw-pnw5",
-    "location": "color\\pnw",
+    "location": "color/pnw",
     "width": 1365,
     "height": 2048,
     "sizes": [
@@ -568,7 +568,7 @@
   {
     "id": "color-pnw-pnw6",
     "src": "/photos/color-pnw-pnw6",
-    "location": "color\\pnw",
+    "location": "color/pnw",
     "width": 2048,
     "height": 1365,
     "sizes": [
@@ -591,7 +591,7 @@
   {
     "id": "color-pnw-pnw7",
     "src": "/photos/color-pnw-pnw7",
-    "location": "color\\pnw",
+    "location": "color/pnw",
     "width": 1365,
     "height": 2048,
     "sizes": [
@@ -613,7 +613,7 @@
   {
     "id": "color-pnw-pnw8",
     "src": "/photos/color-pnw-pnw8",
-    "location": "color\\pnw",
+    "location": "color/pnw",
     "width": 1365,
     "height": 2048,
     "sizes": [
@@ -635,7 +635,7 @@
   {
     "id": "color-pnw-pnw9",
     "src": "/photos/color-pnw-pnw9",
-    "location": "color\\pnw",
+    "location": "color/pnw",
     "width": 1365,
     "height": 2048,
     "sizes": [
@@ -657,7 +657,7 @@
   {
     "id": "color-vietnam-namfilm1",
     "src": "/photos/color-vietnam-namfilm1",
-    "location": "color\\vietnam",
+    "location": "color/vietnam",
     "width": 2048,
     "height": 1365,
     "sizes": [
@@ -680,7 +680,7 @@
   {
     "id": "color-vietnam-namfilm10",
     "src": "/photos/color-vietnam-namfilm10",
-    "location": "color\\vietnam",
+    "location": "color/vietnam",
     "width": 1365,
     "height": 2048,
     "sizes": [
@@ -702,7 +702,7 @@
   {
     "id": "color-vietnam-namfilm11",
     "src": "/photos/color-vietnam-namfilm11",
-    "location": "color\\vietnam",
+    "location": "color/vietnam",
     "width": 2048,
     "height": 1365,
     "sizes": [
@@ -725,7 +725,7 @@
   {
     "id": "color-vietnam-namfilm2",
     "src": "/photos/color-vietnam-namfilm2",
-    "location": "color\\vietnam",
+    "location": "color/vietnam",
     "width": 1365,
     "height": 2048,
     "sizes": [
@@ -747,7 +747,7 @@
   {
     "id": "color-vietnam-namfilm3",
     "src": "/photos/color-vietnam-namfilm3",
-    "location": "color\\vietnam",
+    "location": "color/vietnam",
     "width": 1365,
     "height": 2048,
     "sizes": [
@@ -769,7 +769,7 @@
   {
     "id": "color-vietnam-namfilm4",
     "src": "/photos/color-vietnam-namfilm4",
-    "location": "color\\vietnam",
+    "location": "color/vietnam",
     "width": 1365,
     "height": 2048,
     "sizes": [
@@ -791,7 +791,7 @@
   {
     "id": "color-vietnam-namfilm5",
     "src": "/photos/color-vietnam-namfilm5",
-    "location": "color\\vietnam",
+    "location": "color/vietnam",
     "width": 1365,
     "height": 2048,
     "sizes": [
@@ -813,7 +813,7 @@
   {
     "id": "color-vietnam-namfilm6",
     "src": "/photos/color-vietnam-namfilm6",
-    "location": "color\\vietnam",
+    "location": "color/vietnam",
     "width": 2048,
     "height": 1365,
     "sizes": [
@@ -836,7 +836,7 @@
   {
     "id": "color-vietnam-namfilm7",
     "src": "/photos/color-vietnam-namfilm7",
-    "location": "color\\vietnam",
+    "location": "color/vietnam",
     "width": 2048,
     "height": 1365,
     "sizes": [
@@ -859,7 +859,7 @@
   {
     "id": "color-vietnam-namfilm8",
     "src": "/photos/color-vietnam-namfilm8",
-    "location": "color\\vietnam",
+    "location": "color/vietnam",
     "width": 1365,
     "height": 2048,
     "sizes": [
@@ -881,7 +881,7 @@
   {
     "id": "color-vietnam-namfilm9",
     "src": "/photos/color-vietnam-namfilm9",
-    "location": "color\\vietnam",
+    "location": "color/vietnam",
     "width": 1365,
     "height": 2048,
     "sizes": [
@@ -903,7 +903,7 @@
   {
     "id": "digi-centeur-buda1",
     "src": "/photos/digi-centeur-buda1",
-    "location": "digi\\centeur",
+    "location": "digi/centeur",
     "width": 2048,
     "height": 1365,
     "sizes": [
@@ -926,7 +926,7 @@
   {
     "id": "digi-centeur-buda2",
     "src": "/photos/digi-centeur-buda2",
-    "location": "digi\\centeur",
+    "location": "digi/centeur",
     "width": 1365,
     "height": 2048,
     "sizes": [
@@ -948,7 +948,7 @@
   {
     "id": "digi-centeur-buda3",
     "src": "/photos/digi-centeur-buda3",
-    "location": "digi\\centeur",
+    "location": "digi/centeur",
     "width": 2048,
     "height": 1365,
     "sizes": [
@@ -971,7 +971,7 @@
   {
     "id": "digi-centeur-germany1",
     "src": "/photos/digi-centeur-germany1",
-    "location": "digi\\centeur",
+    "location": "digi/centeur",
     "width": 1365,
     "height": 2048,
     "sizes": [
@@ -993,7 +993,7 @@
   {
     "id": "digi-centeur-germany10",
     "src": "/photos/digi-centeur-germany10",
-    "location": "digi\\centeur",
+    "location": "digi/centeur",
     "width": 1365,
     "height": 2048,
     "sizes": [
@@ -1015,7 +1015,7 @@
   {
     "id": "digi-centeur-germany11",
     "src": "/photos/digi-centeur-germany11",
-    "location": "digi\\centeur",
+    "location": "digi/centeur",
     "width": 1365,
     "height": 2048,
     "sizes": [
@@ -1037,7 +1037,7 @@
   {
     "id": "digi-centeur-germany2",
     "src": "/photos/digi-centeur-germany2",
-    "location": "digi\\centeur",
+    "location": "digi/centeur",
     "width": 2048,
     "height": 1152,
     "sizes": [
@@ -1060,7 +1060,7 @@
   {
     "id": "digi-centeur-germany3",
     "src": "/photos/digi-centeur-germany3",
-    "location": "digi\\centeur",
+    "location": "digi/centeur",
     "width": 1365,
     "height": 2048,
     "sizes": [
@@ -1082,7 +1082,7 @@
   {
     "id": "digi-centeur-germany4",
     "src": "/photos/digi-centeur-germany4",
-    "location": "digi\\centeur",
+    "location": "digi/centeur",
     "width": 1365,
     "height": 2048,
     "sizes": [
@@ -1091,7 +1091,7 @@
     ],
     "placeholder": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAACwAwCdASoUAB4APx18sVO/qCSit+gD8COJZQDI1EU1y/fz0487AAD+663CrjRxsHXKNIS3t+nY/+HEqJnev2/AAAA=",
     "exif": {
-      "date": "2024-05-24",
+      "date": "2024-05-25",
       "camera": "RICOH IMAGING COMPANY, LTD. RICOH GR IIIx",
       "focalLength": 26,
       "aperture": 5.6,
@@ -1104,7 +1104,7 @@
   {
     "id": "digi-centeur-germany6",
     "src": "/photos/digi-centeur-germany6",
-    "location": "digi\\centeur",
+    "location": "digi/centeur",
     "width": 1365,
     "height": 2048,
     "sizes": [
@@ -1113,7 +1113,7 @@
     ],
     "placeholder": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADQAwCdASoUAB4APyV2slOuJySit/qoAcAkiWcAzcAQNZncwSYJz8AA/p3GCWl8RRq4162mjkNRAYJPYjui/+5IwCQR2Nkv6up/c23IUmK2oAAA",
     "exif": {
-      "date": "2024-05-24",
+      "date": "2024-05-25",
       "camera": "RICOH IMAGING COMPANY, LTD. RICOH GR IIIx",
       "focalLength": 26,
       "aperture": 4.5,
@@ -1126,7 +1126,7 @@
   {
     "id": "digi-centeur-germany7",
     "src": "/photos/digi-centeur-germany7",
-    "location": "digi\\centeur",
+    "location": "digi/centeur",
     "width": 1365,
     "height": 2048,
     "sizes": [
@@ -1148,7 +1148,7 @@
   {
     "id": "digi-centeur-germany8",
     "src": "/photos/digi-centeur-germany8",
-    "location": "digi\\centeur",
+    "location": "digi/centeur",
     "width": 2048,
     "height": 1365,
     "sizes": [
@@ -1171,7 +1171,7 @@
   {
     "id": "digi-centeur-germany9",
     "src": "/photos/digi-centeur-germany9",
-    "location": "digi\\centeur",
+    "location": "digi/centeur",
     "width": 2048,
     "height": 1365,
     "sizes": [
@@ -1194,7 +1194,7 @@
   {
     "id": "digi-centeur-prague1",
     "src": "/photos/digi-centeur-prague1",
-    "location": "digi\\centeur",
+    "location": "digi/centeur",
     "width": 1365,
     "height": 2048,
     "sizes": [
@@ -1216,7 +1216,7 @@
   {
     "id": "digi-centeur-prague2",
     "src": "/photos/digi-centeur-prague2",
-    "location": "digi\\centeur",
+    "location": "digi/centeur",
     "width": 1365,
     "height": 2048,
     "sizes": [
@@ -1238,7 +1238,7 @@
   {
     "id": "digi-centeur-prague3",
     "src": "/photos/digi-centeur-prague3",
-    "location": "digi\\centeur",
+    "location": "digi/centeur",
     "width": 1365,
     "height": 2048,
     "sizes": [
@@ -1260,7 +1260,7 @@
   {
     "id": "digi-centeur-vienna1",
     "src": "/photos/digi-centeur-vienna1",
-    "location": "digi\\centeur",
+    "location": "digi/centeur",
     "width": 1365,
     "height": 2048,
     "sizes": [
@@ -1282,7 +1282,7 @@
   {
     "id": "digi-climbing-climbing1",
     "src": "/photos/digi-climbing-climbing1",
-    "location": "digi\\climbing",
+    "location": "digi/climbing",
     "width": 5781,
     "height": 3854,
     "sizes": [
@@ -1305,7 +1305,7 @@
   {
     "id": "digi-climbing-climbing2",
     "src": "/photos/digi-climbing-climbing2",
-    "location": "digi\\climbing",
+    "location": "digi/climbing",
     "width": 5133,
     "height": 3422,
     "sizes": [
@@ -1328,7 +1328,7 @@
   {
     "id": "digi-climbing-climbing3",
     "src": "/photos/digi-climbing-climbing3",
-    "location": "digi\\climbing",
+    "location": "digi/climbing",
     "width": 5698,
     "height": 3799,
     "sizes": [
@@ -1351,7 +1351,7 @@
   {
     "id": "digi-climbing-climbing4",
     "src": "/photos/digi-climbing-climbing4",
-    "location": "digi\\climbing",
+    "location": "digi/climbing",
     "width": 2048,
     "height": 1365,
     "sizes": [
@@ -1374,7 +1374,7 @@
   {
     "id": "digi-climbing-climbing5",
     "src": "/photos/digi-climbing-climbing5",
-    "location": "digi\\climbing",
+    "location": "digi/climbing",
     "width": 1365,
     "height": 2048,
     "sizes": [
@@ -1396,7 +1396,7 @@
   {
     "id": "digi-climbing-climbing6",
     "src": "/photos/digi-climbing-climbing6",
-    "location": "digi\\climbing",
+    "location": "digi/climbing",
     "width": 3834,
     "height": 5751,
     "sizes": [
@@ -1419,7 +1419,7 @@
   {
     "id": "digi-climbing-climbing7",
     "src": "/photos/digi-climbing-climbing7",
-    "location": "digi\\climbing",
+    "location": "digi/climbing",
     "width": 1365,
     "height": 2048,
     "sizes": [
@@ -1441,7 +1441,7 @@
   {
     "id": "digi-climbing-climbing8",
     "src": "/photos/digi-climbing-climbing8",
-    "location": "digi\\climbing",
+    "location": "digi/climbing",
     "width": 1365,
     "height": 2048,
     "sizes": [
@@ -1463,7 +1463,7 @@
   {
     "id": "digi-italy-italy1",
     "src": "/photos/digi-italy-italy1",
-    "location": "digi\\italy",
+    "location": "digi/italy",
     "width": 1365,
     "height": 2048,
     "sizes": [
@@ -1485,7 +1485,7 @@
   {
     "id": "digi-italy-italy10",
     "src": "/photos/digi-italy-italy10",
-    "location": "digi\\italy",
+    "location": "digi/italy",
     "width": 2048,
     "height": 1365,
     "sizes": [
@@ -1508,7 +1508,7 @@
   {
     "id": "digi-italy-italy11",
     "src": "/photos/digi-italy-italy11",
-    "location": "digi\\italy",
+    "location": "digi/italy",
     "width": 1365,
     "height": 2048,
     "sizes": [
@@ -1517,7 +1517,7 @@
     ],
     "placeholder": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAABQBACdASoUAB4APzGEslOuqKQisAwB0CYJZACsMyGBLKFDfhwn+Bysxy8AAK5SHrZ5FBAbx5P1oUZmG88bYeoXz8bFzvO1Iv/Qu1Uu3IRAfsQc5JJrNL3T3LPoAA==",
     "exif": {
-      "date": "2024-05-09",
+      "date": "2024-05-10",
       "camera": "RICOH IMAGING COMPANY, LTD. RICOH GR IIIx",
       "focalLength": 26,
       "aperture": 5,
@@ -1530,7 +1530,7 @@
   {
     "id": "digi-italy-italy12",
     "src": "/photos/digi-italy-italy12",
-    "location": "digi\\italy",
+    "location": "digi/italy",
     "width": 4000,
     "height": 6000,
     "sizes": [
@@ -1540,7 +1540,7 @@
     ],
     "placeholder": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAAAQBACdASoUAB4APzmCt1OvKCUisBgMAeAnCWMApxQPMhLlEJ8bwFs0AAD8XJO7oV2Ia0K30aH94U5u43h1H65hIqbdNj4QoYl5hKj5ZGxnhHgA",
     "exif": {
-      "date": "2024-05-09",
+      "date": "2024-05-10",
       "camera": "RICOH IMAGING COMPANY, LTD. RICOH GR IIIx",
       "focalLength": 26,
       "aperture": 5,
@@ -1553,7 +1553,7 @@
   {
     "id": "digi-italy-italy13",
     "src": "/photos/digi-italy-italy13",
-    "location": "digi\\italy",
+    "location": "digi/italy",
     "width": 1365,
     "height": 2048,
     "sizes": [
@@ -1575,7 +1575,7 @@
   {
     "id": "digi-italy-italy14",
     "src": "/photos/digi-italy-italy14",
-    "location": "digi\\italy",
+    "location": "digi/italy",
     "width": 1365,
     "height": 2048,
     "sizes": [
@@ -1597,7 +1597,7 @@
   {
     "id": "digi-italy-italy15",
     "src": "/photos/digi-italy-italy15",
-    "location": "digi\\italy",
+    "location": "digi/italy",
     "width": 2048,
     "height": 1365,
     "sizes": [
@@ -1620,7 +1620,7 @@
   {
     "id": "digi-italy-italy16",
     "src": "/photos/digi-italy-italy16",
-    "location": "digi\\italy",
+    "location": "digi/italy",
     "width": 1365,
     "height": 2048,
     "sizes": [
@@ -1629,7 +1629,7 @@
     ],
     "placeholder": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADwAwCdASoUAB4APzmEu1OvKKaisBgMAeAnCWMAuwANP3vn/4bYy6wAAPxU8d09QMRAjV7mg8sIWk9byDW9v84pNN6OJnydmemCEH41mBsZ9ud78+9fcCKYO5tKQAAA",
     "exif": {
-      "date": "2024-05-13",
+      "date": "2024-05-14",
       "camera": "RICOH IMAGING COMPANY, LTD. RICOH GR IIIx",
       "focalLength": 26,
       "aperture": 6.3,
@@ -1642,7 +1642,7 @@
   {
     "id": "digi-italy-italy17",
     "src": "/photos/digi-italy-italy17",
-    "location": "digi\\italy",
+    "location": "digi/italy",
     "width": 1365,
     "height": 2048,
     "sizes": [
@@ -1664,7 +1664,7 @@
   {
     "id": "digi-italy-italy18",
     "src": "/photos/digi-italy-italy18",
-    "location": "digi\\italy",
+    "location": "digi/italy",
     "width": 1365,
     "height": 2048,
     "sizes": [
@@ -1686,7 +1686,7 @@
   {
     "id": "digi-italy-italy19",
     "src": "/photos/digi-italy-italy19",
-    "location": "digi\\italy",
+    "location": "digi/italy",
     "width": 1365,
     "height": 2048,
     "sizes": [
@@ -1708,7 +1708,7 @@
   {
     "id": "digi-italy-italy2",
     "src": "/photos/digi-italy-italy2",
-    "location": "digi\\italy",
+    "location": "digi/italy",
     "width": 1365,
     "height": 2048,
     "sizes": [
@@ -1730,7 +1730,7 @@
   {
     "id": "digi-italy-italy20",
     "src": "/photos/digi-italy-italy20",
-    "location": "digi\\italy",
+    "location": "digi/italy",
     "width": 1365,
     "height": 2048,
     "sizes": [
@@ -1752,7 +1752,7 @@
   {
     "id": "digi-italy-italy21",
     "src": "/photos/digi-italy-italy21",
-    "location": "digi\\italy",
+    "location": "digi/italy",
     "width": 2048,
     "height": 1365,
     "sizes": [
@@ -1775,7 +1775,7 @@
   {
     "id": "digi-italy-italy22",
     "src": "/photos/digi-italy-italy22",
-    "location": "digi\\italy",
+    "location": "digi/italy",
     "width": 2048,
     "height": 1365,
     "sizes": [
@@ -1798,7 +1798,7 @@
   {
     "id": "digi-italy-italy3",
     "src": "/photos/digi-italy-italy3",
-    "location": "digi\\italy",
+    "location": "digi/italy",
     "width": 1365,
     "height": 2048,
     "sizes": [
@@ -1820,7 +1820,7 @@
   {
     "id": "digi-italy-italy4",
     "src": "/photos/digi-italy-italy4",
-    "location": "digi\\italy",
+    "location": "digi/italy",
     "width": 1365,
     "height": 2048,
     "sizes": [
@@ -1829,7 +1829,7 @@
     ],
     "placeholder": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAABQBACdASoUAB4APzmOwFcvKacjqAqp4CcJYwDG9BCUt4bk1OfDReOyZEjsAPq7ys0hl1G6rk/LdqG7X0HQ2NEI2VwOBjQT36wLiHhwgH5EcmWvMMcAAA==",
     "exif": {
-      "date": "2024-04-25",
+      "date": "2024-04-26",
       "camera": "RICOH IMAGING COMPANY, LTD. RICOH GR IIIx",
       "focalLength": 26,
       "aperture": 4,
@@ -1842,7 +1842,7 @@
   {
     "id": "digi-italy-italy5",
     "src": "/photos/digi-italy-italy5",
-    "location": "digi\\italy",
+    "location": "digi/italy",
     "width": 2048,
     "height": 1365,
     "sizes": [
@@ -1852,7 +1852,7 @@
     ],
     "placeholder": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAACwAwCdASoUAA0APzmKu1SvKaYjMAgB4CcJYwCdABXz7IuHeA6KAADKd+1Qpx6qFolbKDMVPcOZIMPRzAA=",
     "exif": {
-      "date": "2024-04-25",
+      "date": "2024-04-26",
       "camera": "RICOH IMAGING COMPANY, LTD. RICOH GR IIIx",
       "focalLength": 26,
       "aperture": 4,
@@ -1865,7 +1865,7 @@
   {
     "id": "digi-italy-italy6",
     "src": "/photos/digi-italy-italy6",
-    "location": "digi\\italy",
+    "location": "digi/italy",
     "width": 1365,
     "height": 2048,
     "sizes": [
@@ -1887,7 +1887,7 @@
   {
     "id": "digi-italy-italy7",
     "src": "/photos/digi-italy-italy7",
-    "location": "digi\\italy",
+    "location": "digi/italy",
     "width": 1365,
     "height": 2048,
     "sizes": [
@@ -1909,7 +1909,7 @@
   {
     "id": "digi-italy-italy8",
     "src": "/photos/digi-italy-italy8",
-    "location": "digi\\italy",
+    "location": "digi/italy",
     "width": 1365,
     "height": 2048,
     "sizes": [
@@ -1931,7 +1931,7 @@
   {
     "id": "digi-italy-italy9",
     "src": "/photos/digi-italy-italy9",
-    "location": "digi\\italy",
+    "location": "digi/italy",
     "width": 3200,
     "height": 4800,
     "sizes": [
@@ -1954,7 +1954,7 @@
   {
     "id": "digi-japan-japan1",
     "src": "/photos/digi-japan-japan1",
-    "location": "digi\\japan",
+    "location": "digi/japan",
     "width": 1365,
     "height": 2048,
     "sizes": [
@@ -1976,7 +1976,7 @@
   {
     "id": "digi-japan-japan10",
     "src": "/photos/digi-japan-japan10",
-    "location": "digi\\japan",
+    "location": "digi/japan",
     "width": 2048,
     "height": 1365,
     "sizes": [
@@ -1999,7 +1999,7 @@
   {
     "id": "digi-japan-japan11",
     "src": "/photos/digi-japan-japan11",
-    "location": "digi\\japan",
+    "location": "digi/japan",
     "width": 2048,
     "height": 1365,
     "sizes": [
@@ -2022,7 +2022,7 @@
   {
     "id": "digi-japan-japan12",
     "src": "/photos/digi-japan-japan12",
-    "location": "digi\\japan",
+    "location": "digi/japan",
     "width": 2048,
     "height": 1536,
     "sizes": [
@@ -2045,7 +2045,7 @@
   {
     "id": "digi-japan-japan2",
     "src": "/photos/digi-japan-japan2",
-    "location": "digi\\japan",
+    "location": "digi/japan",
     "width": 2048,
     "height": 1365,
     "sizes": [
@@ -2068,7 +2068,7 @@
   {
     "id": "digi-japan-japan3",
     "src": "/photos/digi-japan-japan3",
-    "location": "digi\\japan",
+    "location": "digi/japan",
     "width": 1365,
     "height": 2048,
     "sizes": [
@@ -2090,7 +2090,7 @@
   {
     "id": "digi-japan-japan4",
     "src": "/photos/digi-japan-japan4",
-    "location": "digi\\japan",
+    "location": "digi/japan",
     "width": 2048,
     "height": 1365,
     "sizes": [
@@ -2113,7 +2113,7 @@
   {
     "id": "digi-japan-japan5",
     "src": "/photos/digi-japan-japan5",
-    "location": "digi\\japan",
+    "location": "digi/japan",
     "width": 2048,
     "height": 1365,
     "sizes": [
@@ -2136,7 +2136,7 @@
   {
     "id": "digi-japan-japan6",
     "src": "/photos/digi-japan-japan6",
-    "location": "digi\\japan",
+    "location": "digi/japan",
     "width": 2048,
     "height": 1365,
     "sizes": [
@@ -2159,7 +2159,7 @@
   {
     "id": "digi-japan-japan7",
     "src": "/photos/digi-japan-japan7",
-    "location": "digi\\japan",
+    "location": "digi/japan",
     "width": 2048,
     "height": 1365,
     "sizes": [
@@ -2182,7 +2182,7 @@
   {
     "id": "digi-japan-japan8",
     "src": "/photos/digi-japan-japan8",
-    "location": "digi\\japan",
+    "location": "digi/japan",
     "width": 2048,
     "height": 1365,
     "sizes": [
@@ -2205,7 +2205,7 @@
   {
     "id": "digi-japan-japan9",
     "src": "/photos/digi-japan-japan9",
-    "location": "digi\\japan",
+    "location": "digi/japan",
     "width": 2048,
     "height": 1365,
     "sizes": [
@@ -2228,7 +2228,7 @@
   {
     "id": "digi-montana-montana1",
     "src": "/photos/digi-montana-montana1",
-    "location": "digi\\montana",
+    "location": "digi/montana",
     "width": 1365,
     "height": 2048,
     "sizes": [
@@ -2250,7 +2250,7 @@
   {
     "id": "digi-montana-montana2",
     "src": "/photos/digi-montana-montana2",
-    "location": "digi\\montana",
+    "location": "digi/montana",
     "width": 2782,
     "height": 2207,
     "sizes": [
@@ -2273,7 +2273,7 @@
   {
     "id": "digi-montana-montana3",
     "src": "/photos/digi-montana-montana3",
-    "location": "digi\\montana",
+    "location": "digi/montana",
     "width": 2048,
     "height": 1365,
     "sizes": [
@@ -2283,7 +2283,7 @@
     ],
     "placeholder": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAACQAwCdASoUAA0APzmIu1QvKSYjMAgB4CcJYwC7ABIv7uIHhBAAAP6nszwUKHkEsgjg1IIfvNOolU6gAAA=",
     "exif": {
-      "date": "2023-07-03",
+      "date": "2023-07-04",
       "camera": "Canon Canon EOS DIGITAL REBEL XS",
       "focalLength": 50,
       "aperture": 20,
@@ -2296,7 +2296,7 @@
   {
     "id": "digi-montana-montana4",
     "src": "/photos/digi-montana-montana4",
-    "location": "digi\\montana",
+    "location": "digi/montana",
     "width": 2048,
     "height": 1365,
     "sizes": [
@@ -2319,7 +2319,7 @@
   {
     "id": "digi-montana-montana5",
     "src": "/photos/digi-montana-montana5",
-    "location": "digi\\montana",
+    "location": "digi/montana",
     "width": 2048,
     "height": 1365,
     "sizes": [
@@ -2342,7 +2342,7 @@
   {
     "id": "digi-montana-montana6",
     "src": "/photos/digi-montana-montana6",
-    "location": "digi\\montana",
+    "location": "digi/montana",
     "width": 2048,
     "height": 1365,
     "sizes": [
@@ -2352,7 +2352,7 @@
     ],
     "placeholder": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAADQAgCdASoUAA0APzmYvlYvLCajsAgB4CcJZwAAifQAAP7q+5pyaUN333nyoOQe8VAAAA==",
     "exif": {
-      "date": "2023-07-03",
+      "date": "2023-07-04",
       "camera": "Canon Canon EOS DIGITAL REBEL XS",
       "focalLength": 270,
       "aperture": 20,
@@ -2365,7 +2365,7 @@
   {
     "id": "digi-montana-montana7",
     "src": "/photos/digi-montana-montana7",
-    "location": "digi\\montana",
+    "location": "digi/montana",
     "width": 1366,
     "height": 2048,
     "sizes": [
@@ -2387,7 +2387,7 @@
   {
     "id": "digi-montana-montana8",
     "src": "/photos/digi-montana-montana8",
-    "location": "digi\\montana",
+    "location": "digi/montana",
     "width": 2048,
     "height": 1365,
     "sizes": [
@@ -2410,7 +2410,7 @@
   {
     "id": "digi-montana-montana9",
     "src": "/photos/digi-montana-montana9",
-    "location": "digi\\montana",
+    "location": "digi/montana",
     "width": 1365,
     "height": 2048,
     "sizes": [
@@ -2432,7 +2432,7 @@
   {
     "id": "digi-nyc-nyc1",
     "src": "/photos/digi-nyc-nyc1",
-    "location": "digi\\nyc",
+    "location": "digi/nyc",
     "width": 1365,
     "height": 2048,
     "sizes": [
@@ -2454,7 +2454,7 @@
   {
     "id": "digi-nyc-nyc2",
     "src": "/photos/digi-nyc-nyc2",
-    "location": "digi\\nyc",
+    "location": "digi/nyc",
     "width": 1365,
     "height": 2048,
     "sizes": [
@@ -2476,7 +2476,7 @@
   {
     "id": "digi-nyc-nyc3",
     "src": "/photos/digi-nyc-nyc3",
-    "location": "digi\\nyc",
+    "location": "digi/nyc",
     "width": 2048,
     "height": 1365,
     "sizes": [
@@ -2499,7 +2499,7 @@
   {
     "id": "digi-nyc-nyc4",
     "src": "/photos/digi-nyc-nyc4",
-    "location": "digi\\nyc",
+    "location": "digi/nyc",
     "width": 2048,
     "height": 1365,
     "sizes": [
@@ -2522,7 +2522,7 @@
   {
     "id": "digi-nyc-nyc5",
     "src": "/photos/digi-nyc-nyc5",
-    "location": "digi\\nyc",
+    "location": "digi/nyc",
     "width": 2048,
     "height": 1365,
     "sizes": [
@@ -2545,7 +2545,7 @@
   {
     "id": "digi-nyc-nyc6",
     "src": "/photos/digi-nyc-nyc6",
-    "location": "digi\\nyc",
+    "location": "digi/nyc",
     "width": 2048,
     "height": 1365,
     "sizes": [
@@ -2568,7 +2568,7 @@
   {
     "id": "digi-nyc-nyc7",
     "src": "/photos/digi-nyc-nyc7",
-    "location": "digi\\nyc",
+    "location": "digi/nyc",
     "width": 2048,
     "height": 1365,
     "sizes": [
@@ -2591,7 +2591,7 @@
   {
     "id": "digi-pacnw-sb1",
     "src": "/photos/digi-pacnw-sb1",
-    "location": "digi\\pacnw",
+    "location": "digi/pacnw",
     "width": 2048,
     "height": 1365,
     "sizes": [
@@ -2614,7 +2614,7 @@
   {
     "id": "digi-pacnw-sb2",
     "src": "/photos/digi-pacnw-sb2",
-    "location": "digi\\pacnw",
+    "location": "digi/pacnw",
     "width": 1365,
     "height": 2048,
     "sizes": [
@@ -2636,7 +2636,7 @@
   {
     "id": "digi-pacnw-sb3",
     "src": "/photos/digi-pacnw-sb3",
-    "location": "digi\\pacnw",
+    "location": "digi/pacnw",
     "width": 1365,
     "height": 2048,
     "sizes": [
@@ -2658,7 +2658,7 @@
   {
     "id": "digi-pacnw-sb4",
     "src": "/photos/digi-pacnw-sb4",
-    "location": "digi\\pacnw",
+    "location": "digi/pacnw",
     "width": 2048,
     "height": 1365,
     "sizes": [
@@ -2681,7 +2681,7 @@
   {
     "id": "digi-pacnw-sb5",
     "src": "/photos/digi-pacnw-sb5",
-    "location": "digi\\pacnw",
+    "location": "digi/pacnw",
     "width": 1365,
     "height": 2048,
     "sizes": [
@@ -2703,7 +2703,7 @@
   {
     "id": "digi-pacnw-sb6",
     "src": "/photos/digi-pacnw-sb6",
-    "location": "digi\\pacnw",
+    "location": "digi/pacnw",
     "width": 1365,
     "height": 2048,
     "sizes": [
@@ -2725,7 +2725,7 @@
   {
     "id": "digi-pacnw-sb7",
     "src": "/photos/digi-pacnw-sb7",
-    "location": "digi\\pacnw",
+    "location": "digi/pacnw",
     "width": 2048,
     "height": 1365,
     "sizes": [
@@ -2748,7 +2748,7 @@
   {
     "id": "digi-pacnw-sb8",
     "src": "/photos/digi-pacnw-sb8",
-    "location": "digi\\pacnw",
+    "location": "digi/pacnw",
     "width": 1365,
     "height": 2048,
     "sizes": [
@@ -2770,7 +2770,7 @@
   {
     "id": "digi-pacnw-sb9",
     "src": "/photos/digi-pacnw-sb9",
-    "location": "digi\\pacnw",
+    "location": "digi/pacnw",
     "width": 1365,
     "height": 2048,
     "sizes": [
@@ -2792,7 +2792,7 @@
   {
     "id": "digi-vietnam-vietnam1",
     "src": "/photos/digi-vietnam-vietnam1",
-    "location": "digi\\vietnam",
+    "location": "digi/vietnam",
     "width": 2048,
     "height": 1365,
     "sizes": [
@@ -2815,7 +2815,7 @@
   {
     "id": "digi-vietnam-vietnam10",
     "src": "/photos/digi-vietnam-vietnam10",
-    "location": "digi\\vietnam",
+    "location": "digi/vietnam",
     "width": 1365,
     "height": 2048,
     "sizes": [
@@ -2837,7 +2837,7 @@
   {
     "id": "digi-vietnam-vietnam11",
     "src": "/photos/digi-vietnam-vietnam11",
-    "location": "digi\\vietnam",
+    "location": "digi/vietnam",
     "width": 1365,
     "height": 2048,
     "sizes": [
@@ -2859,7 +2859,7 @@
   {
     "id": "digi-vietnam-vietnam12",
     "src": "/photos/digi-vietnam-vietnam12",
-    "location": "digi\\vietnam",
+    "location": "digi/vietnam",
     "width": 1365,
     "height": 2048,
     "sizes": [
@@ -2881,7 +2881,7 @@
   {
     "id": "digi-vietnam-vietnam13",
     "src": "/photos/digi-vietnam-vietnam13",
-    "location": "digi\\vietnam",
+    "location": "digi/vietnam",
     "width": 3163,
     "height": 4744,
     "sizes": [
@@ -2904,7 +2904,7 @@
   {
     "id": "digi-vietnam-vietnam14",
     "src": "/photos/digi-vietnam-vietnam14",
-    "location": "digi\\vietnam",
+    "location": "digi/vietnam",
     "width": 1365,
     "height": 2048,
     "sizes": [
@@ -2926,7 +2926,7 @@
   {
     "id": "digi-vietnam-vietnam15",
     "src": "/photos/digi-vietnam-vietnam15",
-    "location": "digi\\vietnam",
+    "location": "digi/vietnam",
     "width": 2358,
     "height": 3537,
     "sizes": [
@@ -2949,7 +2949,7 @@
   {
     "id": "digi-vietnam-vietnam16",
     "src": "/photos/digi-vietnam-vietnam16",
-    "location": "digi\\vietnam",
+    "location": "digi/vietnam",
     "width": 3200,
     "height": 4800,
     "sizes": [
@@ -2972,7 +2972,7 @@
   {
     "id": "digi-vietnam-vietnam17",
     "src": "/photos/digi-vietnam-vietnam17",
-    "location": "digi\\vietnam",
+    "location": "digi/vietnam",
     "width": 2900,
     "height": 4350,
     "sizes": [
@@ -2995,7 +2995,7 @@
   {
     "id": "digi-vietnam-vietnam18",
     "src": "/photos/digi-vietnam-vietnam18",
-    "location": "digi\\vietnam",
+    "location": "digi/vietnam",
     "width": 6000,
     "height": 4000,
     "sizes": [
@@ -3018,7 +3018,7 @@
   {
     "id": "digi-vietnam-vietnam19",
     "src": "/photos/digi-vietnam-vietnam19",
-    "location": "digi\\vietnam",
+    "location": "digi/vietnam",
     "width": 6000,
     "height": 4000,
     "sizes": [
@@ -3041,7 +3041,7 @@
   {
     "id": "digi-vietnam-vietnam2",
     "src": "/photos/digi-vietnam-vietnam2",
-    "location": "digi\\vietnam",
+    "location": "digi/vietnam",
     "width": 2048,
     "height": 1365,
     "sizes": [
@@ -3064,7 +3064,7 @@
   {
     "id": "digi-vietnam-vietnam20",
     "src": "/photos/digi-vietnam-vietnam20",
-    "location": "digi\\vietnam",
+    "location": "digi/vietnam",
     "width": 1365,
     "height": 2048,
     "sizes": [
@@ -3086,7 +3086,7 @@
   {
     "id": "digi-vietnam-vietnam21",
     "src": "/photos/digi-vietnam-vietnam21",
-    "location": "digi\\vietnam",
+    "location": "digi/vietnam",
     "width": 2048,
     "height": 1462,
     "sizes": [
@@ -3096,7 +3096,7 @@
     ],
     "placeholder": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAABwAwCdASoUAA4APzleyV8vI6qmGAHgJwlpAABdGUPx8vgjIQAA3GQ9o6P5mE14QpgAAAAA",
     "exif": {
-      "date": "2024-10-25",
+      "date": "2024-10-26",
       "camera": "RICOH IMAGING COMPANY, LTD. RICOH GR IIIx",
       "focalLength": 26,
       "aperture": 2.8,
@@ -3109,7 +3109,7 @@
   {
     "id": "digi-vietnam-vietnam22",
     "src": "/photos/digi-vietnam-vietnam22",
-    "location": "digi\\vietnam",
+    "location": "digi/vietnam",
     "width": 2048,
     "height": 1365,
     "sizes": [
@@ -3132,7 +3132,7 @@
   {
     "id": "digi-vietnam-vietnam23",
     "src": "/photos/digi-vietnam-vietnam23",
-    "location": "digi\\vietnam",
+    "location": "digi/vietnam",
     "width": 2048,
     "height": 1365,
     "sizes": [
@@ -3155,7 +3155,7 @@
   {
     "id": "digi-vietnam-vietnam24",
     "src": "/photos/digi-vietnam-vietnam24",
-    "location": "digi\\vietnam",
+    "location": "digi/vietnam",
     "width": 2429,
     "height": 3644,
     "sizes": [
@@ -3165,7 +3165,7 @@
     ],
     "placeholder": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAAAwAwCdASoUAB4APzmGvFa+qCYjsBgIA9AnCWcAznQYejQoAP7q+lNgq1f0hEd5cHXInbMmGwM7noAAAAA=",
     "exif": {
-      "date": "2024-01-16",
+      "date": "2024-01-17",
       "camera": "RICOH IMAGING COMPANY, LTD. RICOH GR IIIx",
       "focalLength": 26,
       "aperture": 3.5,
@@ -3178,7 +3178,7 @@
   {
     "id": "digi-vietnam-vietnam25",
     "src": "/photos/digi-vietnam-vietnam25",
-    "location": "digi\\vietnam",
+    "location": "digi/vietnam",
     "width": 3782,
     "height": 5673,
     "sizes": [
@@ -3201,7 +3201,7 @@
   {
     "id": "digi-vietnam-vietnam26",
     "src": "/photos/digi-vietnam-vietnam26",
-    "location": "digi\\vietnam",
+    "location": "digi/vietnam",
     "width": 2048,
     "height": 1463,
     "sizes": [
@@ -3211,7 +3211,7 @@
     ],
     "placeholder": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAADQAgCdASoUAA4APzmGu1Q/qSYjMAgD8CcJaQAAfj4AAP7rrLC8zhyKNsPF5qvCTAAAAA==",
     "exif": {
-      "date": "2024-10-25",
+      "date": "2024-10-26",
       "camera": "RICOH IMAGING COMPANY, LTD. RICOH GR IIIx",
       "focalLength": 26,
       "aperture": 2.8,
@@ -3224,7 +3224,7 @@
   {
     "id": "digi-vietnam-vietnam3",
     "src": "/photos/digi-vietnam-vietnam3",
-    "location": "digi\\vietnam",
+    "location": "digi/vietnam",
     "width": 1365,
     "height": 2048,
     "sizes": [
@@ -3246,7 +3246,7 @@
   {
     "id": "digi-vietnam-vietnam4",
     "src": "/photos/digi-vietnam-vietnam4",
-    "location": "digi\\vietnam",
+    "location": "digi/vietnam",
     "width": 5477,
     "height": 3651,
     "sizes": [
@@ -3269,7 +3269,7 @@
   {
     "id": "digi-vietnam-vietnam5",
     "src": "/photos/digi-vietnam-vietnam5",
-    "location": "digi\\vietnam",
+    "location": "digi/vietnam",
     "width": 6000,
     "height": 4000,
     "sizes": [
@@ -3292,7 +3292,7 @@
   {
     "id": "digi-vietnam-vietnam6",
     "src": "/photos/digi-vietnam-vietnam6",
-    "location": "digi\\vietnam",
+    "location": "digi/vietnam",
     "width": 3831,
     "height": 5746,
     "sizes": [
@@ -3315,7 +3315,7 @@
   {
     "id": "digi-vietnam-vietnam7",
     "src": "/photos/digi-vietnam-vietnam7",
-    "location": "digi\\vietnam",
+    "location": "digi/vietnam",
     "width": 1365,
     "height": 2048,
     "sizes": [
@@ -3337,7 +3337,7 @@
   {
     "id": "digi-vietnam-vietnam8",
     "src": "/photos/digi-vietnam-vietnam8",
-    "location": "digi\\vietnam",
+    "location": "digi/vietnam",
     "width": 1365,
     "height": 2048,
     "sizes": [
@@ -3359,7 +3359,7 @@
   {
     "id": "digi-vietnam-vietnam9",
     "src": "/photos/digi-vietnam-vietnam9",
-    "location": "digi\\vietnam",
+    "location": "digi/vietnam",
     "width": 2048,
     "height": 1365,
     "sizes": [
