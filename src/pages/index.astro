@@ -3,37 +3,35 @@ import PhotoLayout from '../layouts/PhotoLayout.astro';
 
 const nav = [
   { href: '#about', label: 'About', key: 'about' },
-  { href: '#projects', label: 'Projects', key: 'projects' },
   { href: '#experience', label: 'Experience', key: 'experience' },
+  { href: '#projects', label: 'Projects', key: 'projects' },
   { href: '/photography', label: 'Photography', key: 'photography' }
 ];
 
-const eyebrow = 'AI Engineer · Boulderer · Photographer';
-
 const intro =
-  'Artificial Intelligence engineer at Copado. I like working end-to-end — building the systems that ' +
-  'have to work and the interfaces that make them feel like yours. Off the clock: bouldering at a ' +
-  'V12 level, plus film and digital photography.';
+  "I'm a software engineer at Copado, working on the company's AI platform. " +
+  'Outside of work I boulder (up to V12) and shoot film and digital photography.';
 
-const location = 'New Orleans, LA · Relocating to Denver, CO';
+const location = 'New Orleans, moving to Denver.';
 
 const about = [
-  'I build AI tooling, web apps, and developer infrastructure — lately that means agentic workflows and MCP integrations that let AI clients like Claude and Cursor work with real enterprise data.',
-  'I tend to take features end-to-end: Python and FastAPI on the back end, Angular or React on the front, and the access controls and infrastructure that hold it together.',
-  'My thesis dug into how students actually use AI, and it left me caring as much about how these tools get used as how they get built.'
+  "At Copado I build features end to end, from the Python and FastAPI services to the Angular UI. Recently that's meant dataset sharing, document previews, and opening the platform's MCP server up to clients like Claude and Cursor.",
+  'Before that I studied computer science and statistics at Colorado College, where my thesis looked at how students there actually use AI tools.'
 ];
 
 const education = {
   school: 'Colorado College',
-  degree: 'B.A. Computer Science, Minor in Statistics',
-  thesis: 'Analysis of Artificial Intelligence Use at Colorado College',
-  honors: ['GPA 3.89', "Dean's List"],
-  period: 'May 2025'
+  period: 'May 2025',
+  lines: [
+    'B.A. Computer Science, Minor in Statistics',
+    "GPA 3.89, Dean's List",
+    'Thesis: Analysis of Artificial Intelligence Use at Colorado College'
+  ]
 };
 
 const skills = [
   { group: 'Languages', items: ['Python', 'TypeScript', 'JavaScript', 'SQL', 'Java', 'R', 'C', 'Apex'] },
-  { group: 'AI / ML', items: ['Agentic AI workflows', 'MCP', 'LLM integration', 'NLP', 'Prompt engineering'] },
+  { group: 'AI/ML', items: ['Agentic AI workflows', 'MCP', 'LLM integration', 'NLP', 'Prompt engineering'] },
   {
     group: 'Frameworks & Tools',
     items: ['FastAPI', 'React', 'Node.js', 'Angular', 'PostgreSQL', 'Docker', 'Google Cloud Storage', 'Git', 'CI/CD', 'REST APIs', 'Salesforce', 'Firebase']
@@ -44,24 +42,27 @@ const projects = [
   {
     name: 'Colorado College AI Taskforce',
     blurb:
-      'Full-stack analytics platform analyzing student LLM usage across 5 departments - NLP over 1,000+ queries, with an interactive dashboard for professors. My thesis project.',
-    tags: ['React', 'Python', 'PostgreSQL', 'NLP'],
+      'My thesis project. A full-stack analytics platform for studying how students use LLMs across 5 departments, with NLP over 1,000+ queries and a dashboard where professors can see usage by course.',
+    stack: ['React', 'Python', 'PostgreSQL', 'NLP'],
     href: 'https://github.com/Skingr/tigerone'
   },
   {
-    name: 'Photography Portfolio',
+    name: 'This site',
     blurb:
-      'This site - an Astro + React portfolio that indexes my film and digital work by color, sorted into an interactive barcode.',
-    tags: ['Astro', 'React'],
+      'Built with Astro and React. The photography section sorts my film and digital work by color into a barcode you can click through.',
+    stack: ['Astro', 'React'],
     href: 'https://github.com/IsaacGreenwald/IsaacGreenwald.github.io'
   }
 ];
 
+// Grouped by company so the Copado intern -> full-time progression reads at a glance.
 const experience = [
   {
-    role: 'AI Software Engineer',
     org: 'Copado',
-    period: 'Apr 2026 - Present',
+    roles: [
+  {
+    role: 'AI Software Engineer',
+    period: 'Apr 2026 – Present',
     note: 'Converted from intern to full-time',
     points: [
       "Designed and shipped an end-to-end dataset-sharing feature with granular access controls for Copado's AI platform, built in Python and FastAPI with an Angular front end, used across 380+ enterprise accounts.",
@@ -72,27 +73,36 @@ const experience = [
   },
   {
     role: 'Software Engineering Intern',
-    org: 'Copado',
-    period: 'Jan 2026 - Mar 2026',
+    period: 'Jan 2026 – Mar 2026',
     points: [
       'Diagnosed and resolved complex deployment errors and customer blockers through root-cause analysis in mirrored reproduction environments.',
       'Implemented Git-based CI/CD pipelines within a Salesforce multi-tenant architecture alongside architect mentors.'
     ]
-  },
-  {
-    role: 'Software Developer Intern',
-    org: 'Farmhouse Chocolates',
-    period: 'Dec 2025 - Jan 2026',
-    points: [
-      'Developed a full-stack web application (React, Node.js, Firebase) to automate inventory tracking and employee task management for local business operations.'
+  }
     ]
   },
   {
-    role: 'Cybersecurity Researcher',
-    org: 'NSF REU · Montana State University',
-    period: 'May 2023 - Aug 2023',
-    points: [
-      'Built a Docker-based client-server environment to simulate network attacks and measure the detection accuracy of Snort intrusion-detection software.'
+    org: 'Farmhouse Chocolates',
+    roles: [
+      {
+        role: 'Software Developer Intern',
+        period: 'Dec 2025 – Jan 2026',
+        points: [
+          'Developed a full-stack web application (React, Node.js, Firebase) to automate inventory tracking and employee task management for local business operations.'
+        ]
+      }
+    ]
+  },
+  {
+    org: 'NSF REU, Montana State University',
+    roles: [
+      {
+        role: 'Cybersecurity Researcher',
+        period: 'May 2023 – Aug 2023',
+        points: [
+          'Built a Docker-based client-server environment to simulate network attacks and measure the detection accuracy of Snort intrusion-detection software.'
+        ]
+      }
     ]
   }
 ];
@@ -113,107 +123,109 @@ const openNew = (href: string) => ext(href) || (href && href.endsWith('.pdf'));
     <div class="hero-col">
       <div class="page-bg" aria-hidden="true"></div>
       <div class="hero">
-        <p class="eyebrow">{eyebrow}</p>
         <h1 class="display">Isaac<br />Greenwald</h1>
         <p class="intro">{intro}</p>
         <p class="location">{location}</p>
-        <div class="links">
+        <p class="links">
           {socials.map(s => (
             <a href={s.href} target={openNew(s.href) ? '_blank' : undefined} rel={openNew(s.href) ? 'noopener' : undefined}>{s.label}</a>
           ))}
-        </div>
+        </p>
       </div>
     </div>
 
     <div class="content-col">
       <section id="about" class="block">
-        <h2 class="kicker">About</h2>
+        <h2>About</h2>
         {about.map(p => <p class="prose">{p}</p>)}
-
-        <div class="edu">
-          <div class="edu-head">
-            <h3>{education.school}</h3>
-            <span class="edu-period">{education.period}</span>
-          </div>
-          <p class="edu-degree">{education.degree}</p>
-          <p class="edu-honors">{education.honors.join('  ·  ')}</p>
-          <p class="edu-thesis"><span class="edu-thesis-label">Thesis</span> {education.thesis}</p>
-        </div>
-      </section>
-
-      <section id="stack" class="block">
-        <h2 class="kicker">Stack</h2>
-        <div class="skill-groups">
-          {skills.map(g => (
-            <div class="skill-group">
-              <h3 class="skill-label">{g.group}</h3>
-              <div class="tags">
-                {g.items.map(s => <span class="tag">{s}</span>)}
-              </div>
-            </div>
-          ))}
-        </div>
-      </section>
-
-      <section id="projects" class="block">
-        <h2 class="kicker">Projects</h2>
-        <ul class="projects">
-          {projects.map(p => {
-            const Tag = p.href ? 'a' : 'div';
-            return (
-              <li class="project">
-                <Tag class="project-link" href={p.href ?? undefined} target={ext(p.href) ? '_blank' : undefined} rel={ext(p.href) ? 'noopener' : undefined}>
-                  <div class="project-head">
-                    <h3>{p.name}</h3>
-                    {p.href && <span class="arrow">↗</span>}
-                  </div>
-                  <p class="project-blurb">{p.blurb}</p>
-                  <div class="tags">
-                    {p.tags.map(t => <span class="tag">{t}</span>)}
-                  </div>
-                </Tag>
-              </li>
-            );
-          })}
-        </ul>
       </section>
 
       <section id="experience" class="block">
-        <h2 class="kicker">Experience</h2>
-        <ul class="experience">
-          {experience.map(e => (
-            <li class="exp">
-              <div class="exp-period">{e.period}</div>
-              <div class="exp-body">
-                <h3>{e.role} <span class="exp-org">· {e.org}</span></h3>
-                {e.note && <p class="exp-note">{e.note}</p>}
-                <ul class="exp-points">
-                  {e.points.map(pt => <li>{pt}</li>)}
+        <h2>Experience</h2>
+        {experience.map(e => (
+          <div class:list={['entry', 'company', { multi: e.roles.length > 1 }]}>
+            <p class="company-name">{e.org}</p>
+            {e.roles.map(r => (
+              <div class="role">
+                <div class="entry-head">
+                  <h3>{r.role}</h3>
+                  <span class="date">{r.period}</span>
+                </div>
+                {r.note && <p class="note">{r.note}</p>}
+                <ul class="points">
+                  {r.points.map(pt => <li>{pt}</li>)}
                 </ul>
               </div>
-            </li>
+            ))}
+          </div>
+        ))}
+      </section>
+
+      <section id="projects" class="block">
+        <h2>Projects</h2>
+        {projects.map(p => (
+          <div class="entry">
+            <h3><a class="title-link" href={p.href} target="_blank" rel="noopener">{p.name}<span class="arrow" aria-hidden="true">↗</span></a></h3>
+            <p class="prose">{p.blurb}</p>
+            <p class="stack">{p.stack.join(', ')}</p>
+          </div>
+        ))}
+      </section>
+
+      <section id="education" class="block">
+        <h2>Education</h2>
+        <div class="entry">
+          <div class="entry-head">
+            <h3>{education.school}</h3>
+            <span class="date">{education.period}</span>
+          </div>
+          {education.lines.map(l => <p class="detail">{l}</p>)}
+        </div>
+      </section>
+
+      <section id="skills" class="block">
+        <h2>Skills</h2>
+        <dl class="skills">
+          {skills.map(g => (
+            <Fragment>
+              <dt>{g.group}</dt>
+              <dd>{g.items.join(', ')}</dd>
+            </Fragment>
           ))}
-        </ul>
+        </dl>
       </section>
     </div>
   </main>
 
   <script>
-    document.querySelectorAll('a[href^="mailto:"]').forEach(a => {
-      a.addEventListener('click', async e => {
-        const email = (a.getAttribute('href') || '').replace('mailto:', '');
-        try {
-          await navigator.clipboard.writeText(email);
-          e.preventDefault();
-          const original = a.textContent;
-          a.textContent = 'Copied ✓';
-          a.classList.add('copied');
-          setTimeout(() => { a.textContent = original; a.classList.remove('copied'); }, 1500);
-        } catch {
-          /* clipboard unavailable — let the default mailto: proceed */
+    const blocks = [...document.querySelectorAll<HTMLElement>('.content-col .block')];
+
+    // Rise-in on first view.
+    document.documentElement.classList.add('reveal');
+    const revealer = new IntersectionObserver(
+      entries => entries.forEach(en => {
+        if (en.isIntersecting) {
+          en.target.classList.add('in');
+          revealer.unobserve(en.target);
         }
-      });
-    });
+      }),
+      { rootMargin: '0px 0px -8% 0px' }
+    );
+    blocks.forEach(b => revealer.observe(b));
+
+    // Brighten the nav link for whichever section is in the middle of the viewport.
+    const navLinks = new Map(
+      [...document.querySelectorAll<HTMLAnchorElement>('.nav a[href^="#"]')].map(a => [a.hash.slice(1), a])
+    );
+    const spy = new IntersectionObserver(
+      entries => entries.forEach(en => {
+        if (!en.isIntersecting) return;
+        navLinks.forEach(a => a.classList.remove('current'));
+        navLinks.get(en.target.id)?.classList.add('current');
+      }),
+      { rootMargin: '-45% 0px -50% 0px' }
+    );
+    blocks.forEach(b => spy.observe(b));
   </script>
 
   <style>
@@ -228,6 +240,8 @@ const openNew = (href: string) => ext(href) || (href && href.endsWith('.pdf'));
       gap: 3.5rem;
       position: relative;
       z-index: 1;
+      /* Warm print toning on the B&W hero photo, like a sepia-toned darkroom print. 0 = pure B&W. */
+      --photo-tone: 0.35;
     }
 
     .hero-col {
@@ -253,7 +267,7 @@ const openNew = (href: string) => ext(href) || (href && href.endsWith('.pdf'));
       background:
         linear-gradient(95deg, rgba(10, 10, 10, 0.26) 0%, rgba(10, 10, 10, 0.42) 48%, rgba(10, 10, 10, 0) 76%) center / 100% 100% no-repeat,
         url('/hands.png') center / cover no-repeat;
-      filter: brightness(0.45) contrast(1.0);
+      filter: brightness(0.45) contrast(1.0) sepia(var(--photo-tone));
       -webkit-mask-image: radial-gradient(ellipse 70% 74% at 32% 46%, #000 8%, rgba(0, 0, 0, 0.35) 48%, transparent 70%);
       mask-image: radial-gradient(ellipse 70% 74% at 32% 46%, #000 8%, rgba(0, 0, 0, 0.35) 48%, transparent 70%);
     }
@@ -281,14 +295,6 @@ const openNew = (href: string) => ext(href) || (href && href.endsWith('.pdf'));
     .hero .display,
     .hero .intro { text-shadow: 0 1px 16px rgba(0, 0, 0, 0.6); }
 
-    .eyebrow {
-      font-family: var(--font-mono);
-      font-size: 0.74rem;
-      text-transform: uppercase;
-      letter-spacing: 0.16em;
-      color: #b8b8b8;
-      margin-bottom: 1.5rem;
-    }
     .display {
       font-family: var(--font-serif);
       font-weight: 500;
@@ -297,253 +303,182 @@ const openNew = (href: string) => ext(href) || (href && href.endsWith('.pdf'));
       letter-spacing: -0.025em;
     }
     .intro {
-      margin-top: 2rem;
+      margin-top: 1.75rem;
       max-width: 30rem;
-      font-size: 1.02rem;
-      line-height: 1.7;
-      color: #b4b4b4;
+      font-size: 1.05rem;
+      line-height: 1.65;
+      color: #aba59b;
     }
-
     .location {
-      margin-top: 1rem;
-      font-family: var(--font-mono);
-      font-size: 0.74rem;
-      text-transform: uppercase;
-      letter-spacing: 0.12em;
-      color: #8f8f8f;
+      margin-top: 0.75rem;
+      font-size: 0.95rem;
+      color: #7b766e;
     }
-
-    /* ---------- LINK ROWS ---------- */
     .links {
       display: flex;
       flex-wrap: wrap;
-      gap: 1.6rem;
-      margin-top: 2.25rem;
-      font-family: var(--font-mono);
-      font-size: 0.92rem;
-      text-transform: uppercase;
-      letter-spacing: 0.1em;
-    }
-    .hero .links {
-      margin-top: 3rem;
-    }
-    .links a {
-      opacity: 0.7;
-      padding-bottom: 4px;
-      border-bottom: 1px solid transparent;
-      transition: color 0.2s ease, border-color 0.2s ease, opacity 0.2s ease;
-    }
-    .links a:hover {
-      opacity: 1;
-      color: var(--accent);
-      border-color: var(--accent);
-    }
-    .links a.copied {
-      opacity: 1;
-      color: var(--accent);
-      border-color: transparent;
+      gap: 0.5rem 1.5rem;
+      margin-top: 2rem;
+      font-size: 0.98rem;
     }
 
-    /* ---------- RIGHT: CONTENT ---------- */
+    /* Plain underlined links; the accent color only shows on hover. */
+    .links a,
+    .title-link {
+      text-decoration: underline;
+      text-decoration-color: rgba(195, 189, 178, 0.25);
+      text-underline-offset: 0.2em;
+      transition: color 0.15s ease, text-decoration-color 0.15s ease;
+    }
+    .links a:hover,
+    .title-link:hover {
+      color: var(--accent);
+      text-decoration-color: var(--accent);
+    }
+
+    /* ---------- CONTENT ---------- */
     .content-col {
       min-width: 0;
-      padding: calc(20vh + var(--header-h)) 0 7rem;
+      padding: calc(20vh + var(--header-h)) 0 6rem;
       position: relative;
       z-index: 2;
     }
-    .block {
-      padding: 4rem 0;
-      border-top: 1px solid var(--hairline);
-    }
-    .content-col .block:first-child {
-      border-top: none;
-      padding-top: 0;
-    }
-    .kicker {
-      font-family: var(--font-mono);
-      font-size: 0.85rem;
-      text-transform: uppercase;
-      letter-spacing: 0.16em;
-      color: var(--accent);
+    .block { padding: 2.5rem 0; }
+    .content-col .block:first-child { padding-top: 0; }
+    /* Serif section heads echo the name in the hero; a hairline carries the eye across. */
+    .block h2 {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      font-family: var(--font-serif);
+      font-size: 1.5rem;
       font-weight: 500;
-      margin-bottom: 2rem;
+      letter-spacing: -0.01em;
+      color: var(--text);
+      margin-bottom: 1.4rem;
+    }
+    .block h2::after {
+      content: '';
+      flex: 1;
+      height: 1px;
+      background: linear-gradient(to right, var(--hairline), transparent);
     }
     .prose {
       max-width: 38rem;
-      font-size: 1.02rem;
-      line-height: 1.75;
-      color: #b4b4b4;
+      font-size: 1rem;
+      line-height: 1.7;
+      color: #9b958b;
     }
-    .prose + .prose { margin-top: 1.1rem; }
+    .prose + .prose { margin-top: 1rem; }
 
-    /* ---------- EDUCATION ---------- */
-    .edu {
-      margin-top: 2.25rem;
-      max-width: 38rem;
-      background: var(--surface);
-      border: 1px solid var(--hairline);
-      border-left: 2px solid var(--accent);
-      border-radius: 0 10px 10px 0;
-      padding: 1.4rem 1.6rem;
-    }
-    .edu-head {
-      display: flex;
-      align-items: baseline;
-      justify-content: space-between;
-      gap: 1rem;
-    }
-    .edu-period {
-      font-family: var(--font-mono);
-      font-size: 0.78rem;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: #a6a6a6;
-      white-space: nowrap;
-    }
-    .edu h3 { font-size: 1.3rem; font-weight: 500; letter-spacing: -0.01em; }
-    .edu-degree { color: #a4a4a4; font-size: 0.95rem; margin-top: 0.3rem; }
-    .edu-honors {
-      margin-top: 0.35rem;
-      font-family: var(--font-mono);
-      font-size: 0.74rem;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: #a6a6a6;
-    }
-    .edu-thesis {
-      margin-top: 0.85rem;
-      color: #d4d4d4;
-      font-size: 0.95rem;
-      line-height: 1.5;
-    }
-    .edu-thesis-label {
-      font-family: var(--font-mono);
-      font-size: 0.6rem;
-      text-transform: uppercase;
-      letter-spacing: 0.14em;
-      color: var(--accent);
-      margin-right: 0.5rem;
-      vertical-align: 0.05em;
-    }
+    .entry + .entry { margin-top: 2rem; }
 
-    /* ---------- SKILLS ---------- */
-    .skill-groups { display: flex; flex-direction: column; gap: 1.6rem; }
-    .skill-label {
-      font-family: var(--font-mono);
-      font-size: 0.7rem;
-      font-weight: 400;
-      text-transform: uppercase;
-      letter-spacing: 0.14em;
-      color: #8f8f8f;
-      margin-bottom: 0.7rem;
+    .company-name {
+      font-size: 0.85rem;
+      color: #7b766e;
+      margin-bottom: 0.35rem;
     }
-
-    /* ---------- TAGS ---------- */
-    .tags { display: flex; flex-wrap: wrap; gap: 0.5rem; }
-    .tag {
-      font-family: var(--font-mono);
-      font-size: 0.84rem;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      color: var(--muted);
-      border: 1px solid rgba(255, 255, 255, 0.16);
-      border-radius: 999px;
-      padding: 0.38rem 0.85rem;
-      transition: color 0.2s ease, border-color 0.2s ease, background 0.2s ease;
-    }
-    .tag:hover {
-      color: var(--text);
-      border-color: rgba(224, 162, 78, 0.5);
-      background: rgba(224, 162, 78, 0.08);
-    }
-
-    /* ---------- PROJECTS ---------- */
-    .projects {
-      list-style: none;
-      display: flex;
-      flex-direction: column;
-      gap: 0.85rem;
-    }
-    .project-link {
-      display: block;
-      padding: 1.5rem 1.6rem;
-      background: var(--surface);
-      border: 1px solid var(--hairline);
-      border-radius: 10px;
-      transition: transform 0.2s ease, background 0.2s ease, border-color 0.2s ease;
-    }
-    a.project-link:hover {
-      transform: translateY(-3px);
-      background: var(--surface-2);
-      border-color: rgba(224, 162, 78, 0.45);
-    }
-    .project-head {
-      display: flex;
-      align-items: baseline;
-      justify-content: space-between;
-      gap: 1rem;
-    }
-    .project-head h3 {
-      font-family: var(--font-serif);
-      font-weight: 500;
-      font-size: 1.4rem;
-    }
-    .arrow { color: var(--faint); transition: color 0.2s ease, transform 0.2s ease; }
-    a.project-link:hover .arrow { color: var(--accent); transform: translate(2px, -2px); }
-    .project-blurb {
-      margin-top: 0.55rem;
-      color: #9a9a9a;
-      font-size: 0.96rem;
-      line-height: 1.6;
-    }
-    .project .tags { margin-top: 1rem; }
-
-    /* ---------- EXPERIENCE ---------- */
-    .experience { list-style: none; }
-    .exp {
-      display: grid;
-      grid-template-columns: 8rem 1fr;
-      gap: 1.25rem;
-      padding: 1.6rem 0;
-      border-bottom: 1px solid var(--hairline);
-    }
-    .exp:last-child { border-bottom: none; }
-    .exp-period {
-      font-family: var(--font-mono);
-      font-size: 0.78rem;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      color: #a6a6a6;
-      padding-top: 0.3rem;
-    }
-    .exp-body h3 { font-size: 1.08rem; font-weight: 500; }
-    .exp-org { color: var(--muted); font-weight: 400; }
-    .exp-note {
-      margin-top: 0.3rem;
-      font-size: 0.82rem;
-      font-style: italic;
-      color: #8a8a8a;
-    }
-    .exp-points {
-      list-style: none;
-      margin-top: 0.7rem;
-      display: flex;
-      flex-direction: column;
-      gap: 0.45rem;
-    }
-    .exp-points li {
+    .role + .role { margin-top: 1.4rem; }
+    /* A thin rail with dots ties stacked roles at one company together. */
+    .company.multi .role {
       position: relative;
-      padding-left: 1.1rem;
-      color: #9a9a9a;
-      font-size: 0.93rem;
-      line-height: 1.6;
+      padding-left: 1.25rem;
     }
-    .exp-points li::before {
-      content: '—';
+    .company.multi .role::before {
+      content: '';
       position: absolute;
       left: 0;
-      color: #555;
+      top: 0.5em;
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--accent);
+      transform: translateX(-3px);
     }
+    .company.multi .role + .role::before {
+      background: var(--bg);
+      box-shadow: inset 0 0 0 1px #57534d;
+    }
+    .company.multi .role:not(:last-child)::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: calc(0.5em + 10px);
+      bottom: calc(-1.4rem + 0.5em - 3px);
+      width: 1px;
+      background: #2e2c29;
+    }
+    .entry-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+    .entry h3 { font-size: 1rem; font-weight: 500; }
+    .entry .prose { margin-top: 0.35rem; }
+    .date {
+      font-size: 0.9rem;
+      color: #7b766e;
+      white-space: nowrap;
+      font-variant-numeric: tabular-nums;
+    }
+    .note { margin-top: 0.15rem; font-size: 0.9rem; color: #7b766e; }
+    .points {
+      margin-top: 0.6rem;
+      padding-left: 1.1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+    }
+    .points li {
+      color: #928c82;
+      font-size: 0.95rem;
+      line-height: 1.6;
+    }
+    .points li::marker { color: #57534d; }
+    .stack { margin-top: 0.35rem; font-size: 0.9rem; color: #7b766e; }
+    .detail {
+      color: #928c82;
+      font-size: 0.95rem;
+      line-height: 1.6;
+      margin-top: 0.2rem;
+    }
+    .skills {
+      display: grid;
+      grid-template-columns: max-content 1fr;
+      gap: 0.6rem 1.5rem;
+      font-size: 0.95rem;
+      line-height: 1.6;
+    }
+    .skills dt { color: var(--text); }
+    .skills dd { color: #928c82; }
+
+    .arrow {
+      display: inline-block;
+      margin-left: 0.2em;
+      font-size: 0.8em;
+      opacity: 0.5;
+      transition: transform 0.2s ease, opacity 0.2s ease;
+    }
+    a:hover .arrow { transform: translate(2px, -2px); opacity: 1; }
+    .title-link { text-decoration: none; }
+    .title-link:hover { text-decoration: underline; }
+
+    /* Subtle rise-in. Only applied once JS adds .reveal, so no-JS still shows everything. */
+    :global(.reveal) .block {
+      opacity: 0;
+      transform: translateY(12px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+    :global(.reveal) .block.in { opacity: 1; transform: none; }
+    @media (prefers-reduced-motion: reduce) {
+      :global(.reveal) .block { opacity: 1; transform: none; transition: none; }
+      .arrow { transition: none; }
+    }
+    :global(.nav a.current) { opacity: 1; }
+
+    /* The site-wide grain overlay reads as decoration here. */
+    :global(.fx-grain) { display: none; }
 
     /* ---------- RESPONSIVE ---------- */
     @media (max-width: 880px) {
@@ -562,7 +497,7 @@ const openNew = (href: string) => ext(href) || (href && href.endsWith('.pdf'));
         background:
           linear-gradient(to bottom, rgba(10, 10, 10, 0.35) 0%, rgba(10, 10, 10, 0.7) 60%, rgba(10, 10, 10, 1) 100%) center top / 100% 100% no-repeat,
           url('/hands.png') 30% top / cover no-repeat;
-        filter: brightness(0.55) contrast(1.04);
+        filter: brightness(0.55) contrast(1.04) sepia(var(--photo-tone));
         -webkit-mask-image: linear-gradient(to bottom, #000 0 45%, transparent 100%);
         mask-image: linear-gradient(to bottom, #000 0 45%, transparent 100%);
       }
@@ -575,31 +510,14 @@ const openNew = (href: string) => ext(href) || (href && href.endsWith('.pdf'));
         padding: calc(var(--header-h) + 3.5rem) 1.5rem 3rem;
       }
       .display { font-size: clamp(2.75rem, 12vw, 4rem); }
-      .intro { margin-top: 1.5rem; font-size: 1rem; }
-      .hero .links { margin-top: 2rem; gap: 0.6rem 1.4rem; font-size: 0.85rem; }
-      .links a { opacity: 0.85; }
+      .intro { margin-top: 1.25rem; font-size: 1rem; }
+      .links { margin-top: 1.5rem; }
 
       .content-col { padding: 1rem 0 4rem; }
-      .block { padding: 3rem 0; }
-      .kicker { margin-bottom: 1.5rem; }
-      .prose { font-size: 0.98rem; }
-
-      .edu { padding: 1.2rem 1.25rem; }
-      .edu-head { flex-direction: column; gap: 0.2rem; }
-
-      .tag { font-size: 0.74rem; padding: 0.32rem 0.7rem; }
-
-      .project-link { padding: 1.25rem; }
-      .project-head h3 { font-size: 1.25rem; }
-
-      .exp { grid-template-columns: 1fr; gap: 0.35rem; padding: 1.4rem 0; }
-      .exp-period { padding-top: 0; }
-      .exp-points li { font-size: 0.92rem; }
-    }
-
-    /* Hover lifts feel sticky on touch screens. */
-    @media (hover: none) {
-      a.project-link:hover { transform: none; }
+      .block { padding: 2rem 0; }
+      .entry-head { flex-direction: column; gap: 0.1rem; }
+      .skills { grid-template-columns: 1fr; gap: 0; }
+      .skills dd + dt { margin-top: 0.75rem; }
     }
   </style>
 </PhotoLayout>

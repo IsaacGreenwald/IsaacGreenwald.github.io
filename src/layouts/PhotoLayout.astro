@@ -58,8 +58,8 @@ const {
         --bg: #0a0a0a;
         --surface: #161616;
         --surface-2: #1d1d1d;
-        --text: #e8e8e8;
-        --muted: #8a8a8a;
+        --text: #c3bdb2;
+        --muted: #827d75;
         --faint: #6a6a6a;
         --hairline: rgba(255, 255, 255, 0.08);
         --accent: #e0a24e;
@@ -69,7 +69,7 @@ const {
         --font-serif: 'Newsreader', Georgia, serif;
         --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
 
-        /* signature-effect knobs — set to 0 to disable while testing */
+        /* signature-effect knobs: set to 0 to disable while testing */
         --grain-opacity: 0.045;
         --glow-opacity: 0;
       }
@@ -155,23 +155,17 @@ const {
         -webkit-backdrop-filter: none;
       }
       .wordmark {
-        font-family: var(--font-mono);
-        font-size: 0.9rem;
+        font-size: 1rem;
         font-weight: 500;
-        text-transform: uppercase;
-        letter-spacing: 0.13em;
         white-space: nowrap;
-        opacity: 0.6;
+        opacity: 0.85;
         transition: opacity 0.2s ease;
       }
       .wordmark:hover { opacity: 1; }
       .nav {
         display: flex;
         gap: 1.75rem;
-        font-family: var(--font-mono);
-        font-size: 0.8rem;
-        text-transform: uppercase;
-        letter-spacing: 0.1em;
+        font-size: 0.95rem;
       }
       .nav a {
         opacity: 0.45;
@@ -193,7 +187,7 @@ const {
           backdrop-filter: blur(12px);
           -webkit-backdrop-filter: blur(12px);
         }
-        .wordmark { font-size: 0.8rem; opacity: 0.85; }
+        .wordmark { font-size: 0.95rem; }
 
         .menu-toggle {
           display: flex;
@@ -228,7 +222,7 @@ const {
           padding: 0.5rem 1.25rem 1.25rem;
           background: var(--bg);
           border-bottom: 1px solid var(--hairline);
-          font-size: 0.85rem;
+          font-size: 1rem;
           visibility: hidden;
           opacity: 0;
           transform: translateY(-6px);
