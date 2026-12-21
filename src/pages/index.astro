@@ -8,15 +8,74 @@ const nav = [
   { href: '/photography', label: 'Photography', key: 'photography' }
 ];
 
-const intro =
-  "I'm a software engineer at Copado, working on the company's AI platform. " +
-  'Outside of work I boulder (up to V12) and shoot film and digital photography.';
+const role = { title: 'AI Software Engineer', org: 'Copado' };
 
-const location = 'New Orleans, moving to Denver.';
+const intro =
+  "I build features end to end on Copado's AI platform, from Python and FastAPI services to the Angular UI. " +
+  'Outside of work I boulder (up to V12) and photograph climbing.';
+
+const location = 'New Orleans, moving to Denver';
+
+// Hero photo. Files are generated into public/photos by scripts/build-photos.mjs.
+const hero = {
+  base: '/photos/digi-climbing-climbing2',
+  width: 1600,
+  height: 1067,
+  alt: 'Noah Wheeler climbing Shaolin, a steep dark overhang between pale rock walls',
+  subject: 'Noah Wheeler on Shaolin (V17).',
+  credit: 'Photo by me, published in Mellow Magazine and the American Climbing Journal and hung at the Mammoth Boardroom.'
+};
 
 const about = [
   "At Copado I build features end to end, from the Python and FastAPI services to the Angular UI. Recently that's meant dataset sharing, document previews, and opening the platform's MCP server up to clients like Claude and Cursor.",
   'Before that I studied computer science and statistics at Colorado College, where my thesis looked at how students there actually use AI tools.'
+];
+
+// Short on purpose: the resume carries the full bullets.
+const experience = [
+  {
+    role: 'AI Software Engineer',
+    org: 'Copado',
+    period: 'Apr 2026 – Present',
+    current: true,
+    summary:
+      'Dataset sharing for 380+ enterprise accounts, document previews for 10+ file types, and MCP access for external AI clients like Claude and Cursor. Converted from intern to full-time.'
+  },
+  {
+    role: 'Software Engineering Intern',
+    org: 'Copado',
+    period: 'Jan – Mar 2026',
+    summary: 'Root-caused deployment errors and customer blockers; built Git-based CI/CD pipelines on Salesforce.'
+  },
+  {
+    role: 'Software Developer Intern',
+    org: 'Farmhouse Chocolates',
+    period: 'Dec 2025 – Jan 2026',
+    summary: 'Full-stack app (React, Node.js, Firebase) for inventory and employee task tracking.'
+  },
+  {
+    role: 'Cybersecurity Researcher',
+    org: 'NSF REU, Montana State',
+    period: 'May – Aug 2023',
+    summary: 'Docker-based environment to simulate network attacks and measure Snort intrusion-detection accuracy.'
+  }
+];
+
+const projects = [
+  {
+    name: 'Colorado College AI Taskforce',
+    blurb:
+      'My thesis project. A full-stack analytics platform for studying how students use LLMs across 5 departments, with NLP over 1,000+ queries and a dashboard where professors can see usage by course.',
+    stack: ['React', 'Python', 'PostgreSQL', 'NLP'],
+    href: 'https://github.com/Skingr/tigerone'
+  },
+  {
+    name: 'This site',
+    blurb:
+      'Built with Astro and React. The photography section sorts my film and digital work by color into a barcode you can click through.',
+    stack: ['Astro', 'React'],
+    href: 'https://github.com/IsaacGreenwald/IsaacGreenwald.github.io'
+  }
 ];
 
 const education = {
@@ -38,169 +97,112 @@ const skills = [
   }
 ];
 
-const projects = [
-  {
-    name: 'Colorado College AI Taskforce',
-    blurb:
-      'My thesis project. A full-stack analytics platform for studying how students use LLMs across 5 departments, with NLP over 1,000+ queries and a dashboard where professors can see usage by course.',
-    stack: ['React', 'Python', 'PostgreSQL', 'NLP'],
-    href: 'https://github.com/Skingr/tigerone'
-  },
-  {
-    name: 'This site',
-    blurb:
-      'Built with Astro and React. The photography section sorts my film and digital work by color into a barcode you can click through.',
-    stack: ['Astro', 'React'],
-    href: 'https://github.com/IsaacGreenwald/IsaacGreenwald.github.io'
-  }
-];
-
-// Grouped by company so the Copado intern -> full-time progression reads at a glance.
-const experience = [
-  {
-    org: 'Copado',
-    roles: [
-  {
-    role: 'AI Software Engineer',
-    period: 'Apr 2026 – Present',
-    note: 'Converted from intern to full-time',
-    points: [
-      "Designed and shipped an end-to-end dataset-sharing feature with granular access controls for Copado's AI platform, built in Python and FastAPI with an Angular front end, used across 380+ enterprise accounts.",
-      'Independently designed and built a document preview feature in Python (FastAPI) and Angular supporting 10+ file types, including binary formats like PDF and Word, served from Google Cloud Storage via keyless, per-user access.',
-      "Collaborating with infrastructure engineers to expose the platform's MCP (Model Context Protocol) server to external AI clients such as Claude and Cursor, and building an admin dashboard to monitor active client connections and manage access grants, including revocation.",
-      'Improved the reliability of Python-based agentic AI workflows that execute scheduled, multi-step task sequences, diagnosing and resolving failure modes in the agent orchestration layer.'
-    ]
-  },
-  {
-    role: 'Software Engineering Intern',
-    period: 'Jan 2026 – Mar 2026',
-    points: [
-      'Diagnosed and resolved complex deployment errors and customer blockers through root-cause analysis in mirrored reproduction environments.',
-      'Implemented Git-based CI/CD pipelines within a Salesforce multi-tenant architecture alongside architect mentors.'
-    ]
-  }
-    ]
-  },
-  {
-    org: 'Farmhouse Chocolates',
-    roles: [
-      {
-        role: 'Software Developer Intern',
-        period: 'Dec 2025 – Jan 2026',
-        points: [
-          'Developed a full-stack web application (React, Node.js, Firebase) to automate inventory tracking and employee task management for local business operations.'
-        ]
-      }
-    ]
-  },
-  {
-    org: 'NSF REU, Montana State University',
-    roles: [
-      {
-        role: 'Cybersecurity Researcher',
-        period: 'May 2023 – Aug 2023',
-        points: [
-          'Built a Docker-based client-server environment to simulate network attacks and measure the detection accuracy of Snort intrusion-detection software.'
-        ]
-      }
-    ]
-  }
-];
-
 const socials = [
+  { label: 'Resume', href: '/resume.pdf' },
   { label: 'Email', href: 'mailto:igreenwald28@gmail.com' },
   { label: 'GitHub', href: 'https://github.com/IsaacGreenwald' },
-  { label: 'LinkedIn', href: 'https://www.linkedin.com/in/isaac-greenwald' },
-  { label: 'Resume', href: '/resume.pdf' }
+  { label: 'LinkedIn', href: 'https://www.linkedin.com/in/isaac-greenwald' }
 ];
 
-const ext = (href: string) => href && href.startsWith('http');
-const openNew = (href: string) => ext(href) || (href && href.endsWith('.pdf'));
+const openNew = (href: string) => href.startsWith('http') || href.endsWith('.pdf');
 ---
 
-<PhotoLayout title="Isaac Greenwald" links={nav} transparentHeader>
+<PhotoLayout title="Isaac Greenwald" links={nav}>
   <main class="home">
-    <div class="hero-col">
-      <div class="page-bg" aria-hidden="true"></div>
-      <div class="hero">
-        <h1 class="display">Isaac<br />Greenwald</h1>
+    <div class="hero">
+      <div class="hero-text">
+        <h1 class="name">Isaac<br />Greenwald</h1>
+        <p class="role">{role.title} <span>at {role.org}</span></p>
         <p class="intro">{intro}</p>
-        <p class="location">{location}</p>
+        <p class="where">{location}</p>
         <p class="links">
           {socials.map(s => (
             <a href={s.href} target={openNew(s.href) ? '_blank' : undefined} rel={openNew(s.href) ? 'noopener' : undefined}>{s.label}</a>
           ))}
         </p>
       </div>
+
+      <figure class="plate">
+        <img
+          src={`${hero.base}-1600.webp`}
+          srcset={`${hero.base}-800.webp 800w, ${hero.base}-1600.webp 1600w`}
+          sizes="(max-width: 860px) 100vw, 58vw"
+          width={hero.width}
+          height={hero.height}
+          alt={hero.alt}
+          fetchpriority="high"
+        />
+        <figcaption>
+          <span><strong>{hero.subject}</strong> {hero.credit}</span>
+          <a href="/photography">More photography →</a>
+        </figcaption>
+      </figure>
     </div>
 
-    <div class="content-col">
-      <section id="about" class="block">
-        <h2>About</h2>
-        {about.map(p => <p class="prose">{p}</p>)}
-      </section>
+    <section id="about" class="block">
+      <h2>About</h2>
+      <div class="prose">
+        {about.map(p => <p>{p}</p>)}
+      </div>
+    </section>
 
-      <section id="experience" class="block">
-        <h2>Experience</h2>
-        {experience.map(e => (
-          <div class:list={['entry', 'company', { multi: e.roles.length > 1 }]}>
-            <p class="company-name">{e.org}</p>
-            {e.roles.map(r => (
-              <div class="role">
-                <div class="entry-head">
-                  <h3>{r.role}</h3>
-                  <span class="date">{r.period}</span>
-                </div>
-                {r.note && <p class="note">{r.note}</p>}
-                <ul class="points">
-                  {r.points.map(pt => <li>{pt}</li>)}
-                </ul>
-              </div>
-            ))}
-          </div>
-        ))}
-      </section>
-
-      <section id="projects" class="block">
-        <h2>Projects</h2>
-        {projects.map(p => (
-          <div class="entry">
-            <h3><a class="title-link" href={p.href} target="_blank" rel="noopener">{p.name}<span class="arrow" aria-hidden="true">↗</span></a></h3>
-            <p class="prose">{p.blurb}</p>
-            <p class="stack">{p.stack.join(', ')}</p>
-          </div>
-        ))}
-      </section>
-
-      <section id="education" class="block">
-        <h2>Education</h2>
-        <div class="entry">
-          <div class="entry-head">
-            <h3>{education.school}</h3>
-            <span class="date">{education.period}</span>
-          </div>
-          {education.lines.map(l => <p class="detail">{l}</p>)}
-        </div>
-      </section>
-
-      <section id="skills" class="block">
-        <h2>Skills</h2>
-        <dl class="skills">
-          {skills.map(g => (
-            <Fragment>
-              <dt>{g.group}</dt>
-              <dd>{g.items.join(', ')}</dd>
-            </Fragment>
+    <section id="experience" class="block">
+      <h2>Experience</h2>
+      <div>
+        <ul class="rows">
+          {experience.map(e => (
+            <li class="row">
+              <h3>{e.role} <span>· {e.org}</span></h3>
+              <span class:list={['when', { now: e.current }]}>{e.period}</span>
+              <p>{e.summary}</p>
+            </li>
           ))}
-        </dl>
-      </section>
-    </div>
+        </ul>
+        <p class="more">Full details in my <a href="/resume.pdf" target="_blank" rel="noopener">resume</a>.</p>
+      </div>
+    </section>
+
+    <section id="projects" class="block">
+      <h2>Projects</h2>
+      <ul class="rows">
+        {projects.map(p => (
+          <li class="row">
+            <h3><a class="title-link" href={p.href} target="_blank" rel="noopener">{p.name}<span class="arrow" aria-hidden="true">↗</span></a></h3>
+            <span class="when">{p.stack.join(', ')}</span>
+            <p>{p.blurb}</p>
+          </li>
+        ))}
+      </ul>
+    </section>
+
+    <section id="education" class="block">
+      <h2>Education</h2>
+      <ul class="rows">
+        <li class="row">
+          <h3>{education.school}</h3>
+          <span class="when">{education.period}</span>
+          <p>{education.lines.join(' · ')}</p>
+        </li>
+      </ul>
+    </section>
+
+    <section id="skills" class="block">
+      <h2>Skills</h2>
+      <dl class="skills">
+        {skills.map(g => (
+          <Fragment>
+            <dt>{g.group}</dt>
+            <dd>{g.items.join(', ')}</dd>
+          </Fragment>
+        ))}
+      </dl>
+    </section>
   </main>
 
   <script>
-    const blocks = [...document.querySelectorAll<HTMLElement>('.content-col .block')];
+    const blocks = [...document.querySelectorAll<HTMLElement>('.home .block')];
 
-    // Rise-in on first view.
+    // Gentle rise-in the first time a section scrolls into view.
     document.documentElement.classList.add('reveal');
     const revealer = new IntersectionObserver(
       entries => entries.forEach(en => {
@@ -213,7 +215,7 @@ const openNew = (href: string) => ext(href) || (href && href.endsWith('.pdf'));
     );
     blocks.forEach(b => revealer.observe(b));
 
-    // Brighten the nav link for whichever section is in the middle of the viewport.
+    // Brighten the nav link for the section in the middle of the viewport.
     const navLinks = new Map(
       [...document.querySelectorAll<HTMLAnchorElement>('.nav a[href^="#"]')].map(a => [a.hash.slice(1), a])
     );
@@ -229,242 +231,170 @@ const openNew = (href: string) => ext(href) || (href && href.endsWith('.pdf'));
   </script>
 
   <style>
+    /* Palette pulled from the hero photo: warm near-black shadow, pale limestone, sandstone accent.
+       Scoped to this page; the Photography pages keep the layout's defaults. */
+    :global(html:root) {
+      --bg: #110e0f;
+      --text: #ece7df;
+      --text-2: #b3ada5;
+      --muted: #7d7880;
+      --hairline: rgba(236, 231, 223, 0.1);
+      --accent: #d9a46c;
+    }
+    /* Line the header up with the 1280px content column. */
+    :global(body .topbar) {
+      background: rgba(17, 14, 15, 0.8);
+      padding-inline: max(clamp(1.25rem, 4vw, 3rem), calc((100vw - 1280px) / 2 + clamp(1.25rem, 4vw, 3rem)));
+    }
+    :global(.nav a.current) { opacity: 1; }
+    /* The site-wide grain overlay reads as decoration here. */
+    :global(.fx-grain) { display: none; }
+
     .home {
       flex: 1;
       width: 100%;
-      max-width: 1400px;
-      margin: calc(-1 * var(--header-h)) auto 0;
-      padding: 0 clamp(2.5rem, 5vw, 6rem) 0 clamp(4rem, 11vw, 12rem);
-      display: grid;
-      grid-template-columns: 1.05fr 1fr;
-      gap: 3.5rem;
-      position: relative;
-      z-index: 1;
-      /* Warm print toning on the B&W hero photo, like a sepia-toned darkroom print. 0 = pure B&W. */
-      --photo-tone: 0.35;
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 clamp(1.25rem, 4vw, 3rem) 4rem;
     }
 
-    .hero-col {
-      position: sticky;
-      top: 0;
-      z-index: 1;
-      align-self: start;
-      height: 100vh;
-      display: flex;
-      flex-direction: column;
-      justify-content: flex-start;
-      padding-top: calc(20vh + var(--header-h));
-    }
-    .page-bg {
-      position: absolute;
-      top: calc(28% + var(--header-h));
-      left: calc(-1 * (clamp(4rem, 11vw, 12rem) + max(0px, (100vw - 1300px) / 2)));
-      transform: translateY(-50%);
-      width: min(100rem, 75vw);
-      aspect-ratio: 1272 / 705;
-      z-index: -1;
-      pointer-events: none;
-      background:
-        linear-gradient(95deg, rgba(10, 10, 10, 0.26) 0%, rgba(10, 10, 10, 0.42) 48%, rgba(10, 10, 10, 0) 76%) center / 100% 100% no-repeat,
-        url('/hands.png') center / cover no-repeat;
-      filter: brightness(0.45) contrast(1.0) sepia(var(--photo-tone));
-      -webkit-mask-image: radial-gradient(ellipse 70% 74% at 32% 46%, #000 8%, rgba(0, 0, 0, 0.35) 48%, transparent 70%);
-      mask-image: radial-gradient(ellipse 70% 74% at 32% 46%, #000 8%, rgba(0, 0, 0, 0.35) 48%, transparent 70%);
-    }
+    /* ---------- FIRST SCREEN: credentials left, photo right ---------- */
     .hero {
-      position: relative;
-      z-index: 1;
-      max-width: 34rem;
-      padding-left: clamp(1.5rem, 6vw, 6rem);
-      padding-right: 1rem;
+      min-height: calc(100vh - var(--header-h));
+      display: grid;
+      grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+      gap: clamp(2rem, 5vw, 4.5rem);
+      align-items: center;
+      padding-bottom: 3rem;
     }
-    /* Soft dark pool that darkens the image only behind the hero text. */
-    .hero::before {
-      content: '';
-      position: absolute;
-      inset: -8rem -10rem;
-      z-index: -1;
-      pointer-events: none;
-      background: radial-gradient(
-        ellipse 55% 60% at 45% 50%,
-        rgba(10, 10, 10, 0.8) 0%,
-        rgba(10, 10, 10, 0.65) 38%,
-        transparent 66%
-      );
-    }
-    .hero .display,
-    .hero .intro { text-shadow: 0 1px 16px rgba(0, 0, 0, 0.6); }
-
-    .display {
+    .name {
       font-family: var(--font-serif);
-      font-weight: 500;
-      font-size: clamp(2.6rem, 4.8vw, 4.5rem);
-      line-height: 0.97;
-      letter-spacing: -0.025em;
+      font-weight: 400;
+      font-size: clamp(3rem, 5.6vw, 5rem);
+      line-height: 0.95;
+      letter-spacing: -0.03em;
     }
+    .role { margin-top: 1.5rem; font-size: 1.1rem; }
+    .role span { color: var(--muted); }
     .intro {
-      margin-top: 1.75rem;
-      max-width: 30rem;
-      font-size: 1.05rem;
+      margin-top: 0.9rem;
+      max-width: 28rem;
+      font-size: 1.02rem;
       line-height: 1.65;
-      color: #aba59b;
+      color: var(--text-2);
     }
-    .location {
-      margin-top: 0.75rem;
-      font-size: 0.95rem;
-      color: #7b766e;
-    }
+    .where { margin-top: 0.9rem; font-size: 0.92rem; color: var(--muted); }
     .links {
       display: flex;
       flex-wrap: wrap;
-      gap: 0.5rem 1.5rem;
+      gap: 0.6rem 1.5rem;
       margin-top: 2rem;
       font-size: 0.98rem;
     }
-
-    /* Plain underlined links; the accent color only shows on hover. */
     .links a,
-    .title-link {
+    .more a,
+    .plate figcaption a {
       text-decoration: underline;
-      text-decoration-color: rgba(195, 189, 178, 0.25);
-      text-underline-offset: 0.2em;
+      text-decoration-color: rgba(236, 231, 223, 0.25);
+      text-underline-offset: 0.22em;
       transition: color 0.15s ease, text-decoration-color 0.15s ease;
     }
     .links a:hover,
-    .title-link:hover {
+    .more a:hover,
+    .plate figcaption a:hover {
       color: var(--accent);
       text-decoration-color: var(--accent);
     }
 
-    /* ---------- CONTENT ---------- */
-    .content-col {
-      min-width: 0;
-      padding: calc(20vh + var(--header-h)) 0 6rem;
-      position: relative;
-      z-index: 2;
+    .plate img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 2px;
     }
-    .block { padding: 2.5rem 0; }
-    .content-col .block:first-child { padding-top: 0; }
-    /* Serif section heads echo the name in the hero; a hairline carries the eye across. */
-    .block h2 {
+    .plate figcaption {
+      margin-top: 0.85rem;
       display: flex;
-      align-items: center;
-      gap: 1rem;
-      font-family: var(--font-serif);
-      font-size: 1.5rem;
-      font-weight: 500;
-      letter-spacing: -0.01em;
-      color: var(--text);
-      margin-bottom: 1.4rem;
-    }
-    .block h2::after {
-      content: '';
-      flex: 1;
-      height: 1px;
-      background: linear-gradient(to right, var(--hairline), transparent);
-    }
-    .prose {
-      max-width: 38rem;
-      font-size: 1rem;
-      line-height: 1.7;
-      color: #9b958b;
-    }
-    .prose + .prose { margin-top: 1rem; }
-
-    .entry + .entry { margin-top: 2rem; }
-
-    .company-name {
-      font-size: 0.85rem;
-      color: #7b766e;
-      margin-bottom: 0.35rem;
-    }
-    .role + .role { margin-top: 1.4rem; }
-    /* A thin rail with dots ties stacked roles at one company together. */
-    .company.multi .role {
-      position: relative;
-      padding-left: 1.25rem;
-    }
-    .company.multi .role::before {
-      content: '';
-      position: absolute;
-      left: 0;
-      top: 0.5em;
-      width: 7px;
-      height: 7px;
-      border-radius: 50%;
-      background: var(--accent);
-      transform: translateX(-3px);
-    }
-    .company.multi .role + .role::before {
-      background: var(--bg);
-      box-shadow: inset 0 0 0 1px #57534d;
-    }
-    .company.multi .role:not(:last-child)::after {
-      content: '';
-      position: absolute;
-      left: 0;
-      top: calc(0.5em + 10px);
-      bottom: calc(-1.4rem + 0.5em - 3px);
-      width: 1px;
-      background: #2e2c29;
-    }
-    .entry-head {
-      display: flex;
-      align-items: baseline;
       justify-content: space-between;
-      gap: 1rem;
+      gap: 1.5rem;
+      font-size: 0.85rem;
+      line-height: 1.5;
+      color: var(--muted);
     }
-    .entry h3 { font-size: 1rem; font-weight: 500; }
-    .entry .prose { margin-top: 0.35rem; }
-    .date {
-      font-size: 0.9rem;
-      color: #7b766e;
+    .plate figcaption strong { color: var(--text-2); font-weight: 500; }
+    .plate figcaption a { white-space: nowrap; color: var(--text-2); }
+
+    /* ---------- SECTIONS: heading left, content right ---------- */
+    .block {
+      display: grid;
+      grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+      gap: clamp(2rem, 5vw, 4.5rem);
+      padding: 4rem 0;
+      border-top: 1px solid var(--hairline);
+      scroll-margin-top: var(--header-h);
+    }
+    h2 {
+      font-family: var(--font-serif);
+      font-weight: 400;
+      font-size: 1.75rem;
+      letter-spacing: -0.01em;
+      line-height: 1.1;
+    }
+    .prose p {
+      max-width: 40rem;
+      font-size: 1.05rem;
+      line-height: 1.7;
+      color: var(--text-2);
+    }
+    .prose p + p { margin-top: 1rem; }
+
+    .rows { list-style: none; }
+    .row {
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 0.25rem 2rem;
+      padding: 1.2rem 0;
+      border-bottom: 1px solid var(--hairline);
+    }
+    .row:first-child { padding-top: 0; }
+    .row h3 { font-size: 1rem; font-weight: 500; }
+    .row h3 span { color: var(--muted); font-weight: 400; }
+    .row p {
+      grid-column: 1 / -1;
+      max-width: 40rem;
+      font-size: 0.96rem;
+      line-height: 1.6;
+      color: var(--text-2);
+    }
+    .when {
+      font-size: 0.88rem;
+      color: var(--muted);
       white-space: nowrap;
       font-variant-numeric: tabular-nums;
     }
-    .note { margin-top: 0.15rem; font-size: 0.9rem; color: #7b766e; }
-    .points {
-      margin-top: 0.6rem;
-      padding-left: 1.1rem;
-      display: flex;
-      flex-direction: column;
-      gap: 0.4rem;
-    }
-    .points li {
-      color: #928c82;
-      font-size: 0.95rem;
-      line-height: 1.6;
-    }
-    .points li::marker { color: #57534d; }
-    .stack { margin-top: 0.35rem; font-size: 0.9rem; color: #7b766e; }
-    .detail {
-      color: #928c82;
-      font-size: 0.95rem;
-      line-height: 1.6;
-      margin-top: 0.2rem;
-    }
-    .skills {
-      display: grid;
-      grid-template-columns: max-content 1fr;
-      gap: 0.6rem 1.5rem;
-      font-size: 0.95rem;
-      line-height: 1.6;
-    }
-    .skills dt { color: var(--text); }
-    .skills dd { color: #928c82; }
+    .when.now { color: var(--accent); }
+    .more { margin-top: 1.25rem; font-size: 0.95rem; color: var(--text-2); }
 
+    .title-link:hover { color: var(--accent); }
     .arrow {
       display: inline-block;
-      margin-left: 0.2em;
+      margin-left: 0.25em;
       font-size: 0.8em;
       opacity: 0.5;
       transition: transform 0.2s ease, opacity 0.2s ease;
     }
-    a:hover .arrow { transform: translate(2px, -2px); opacity: 1; }
-    .title-link { text-decoration: none; }
-    .title-link:hover { text-decoration: underline; }
+    .title-link:hover .arrow { transform: translate(2px, -2px); opacity: 1; }
 
-    /* Subtle rise-in. Only applied once JS adds .reveal, so no-JS still shows everything. */
+    .skills {
+      display: grid;
+      grid-template-columns: max-content 1fr;
+      gap: 0.75rem 1.5rem;
+      font-size: 0.96rem;
+      line-height: 1.6;
+    }
+    .skills dd { color: var(--text-2); }
+
+    /* Rise-in. Only applied once JS adds .reveal, so no-JS still shows everything. */
     :global(.reveal) .block {
       opacity: 0;
       transform: translateY(12px);
@@ -475,47 +405,17 @@ const openNew = (href: string) => ext(href) || (href && href.endsWith('.pdf'));
       :global(.reveal) .block { opacity: 1; transform: none; transition: none; }
       .arrow { transition: none; }
     }
-    :global(.nav a.current) { opacity: 1; }
-
-    /* The site-wide grain overlay reads as decoration here. */
-    :global(.fx-grain) { display: none; }
 
     /* ---------- RESPONSIVE ---------- */
-    @media (max-width: 880px) {
-      .home {
+    @media (max-width: 860px) {
+      .hero {
         grid-template-columns: 1fr;
-        gap: 0;
-        padding: 0 1.5rem;
+        min-height: 0;
+        padding: 2rem 0 3rem;
       }
-      .page-bg {
-        top: 0;
-        left: 0;
-        transform: none;
-        width: 100%;
-        height: 100%;
-        aspect-ratio: auto;
-        background:
-          linear-gradient(to bottom, rgba(10, 10, 10, 0.35) 0%, rgba(10, 10, 10, 0.7) 60%, rgba(10, 10, 10, 1) 100%) center top / 100% 100% no-repeat,
-          url('/hands.png') 30% top / cover no-repeat;
-        filter: brightness(0.55) contrast(1.04) sepia(var(--photo-tone));
-        -webkit-mask-image: linear-gradient(to bottom, #000 0 45%, transparent 100%);
-        mask-image: linear-gradient(to bottom, #000 0 45%, transparent 100%);
-      }
-      .hero { max-width: 36rem; padding: 0; }
-      .hero::before { inset: -4rem -1.5rem; }
-      .hero-col {
-        position: relative;
-        height: auto;
-        margin: 0 -1.5rem;
-        padding: calc(var(--header-h) + 3.5rem) 1.5rem 3rem;
-      }
-      .display { font-size: clamp(2.75rem, 12vw, 4rem); }
-      .intro { margin-top: 1.25rem; font-size: 1rem; }
-      .links { margin-top: 1.5rem; }
-
-      .content-col { padding: 1rem 0 4rem; }
-      .block { padding: 2rem 0; }
-      .entry-head { flex-direction: column; gap: 0.1rem; }
+      .plate figcaption { flex-direction: column; gap: 0.4rem; }
+      .block { grid-template-columns: 1fr; gap: 1.25rem; padding: 3rem 0; }
+      .row { grid-template-columns: 1fr; gap: 0.15rem; }
       .skills { grid-template-columns: 1fr; gap: 0; }
       .skills dd + dt { margin-top: 0.75rem; }
     }
